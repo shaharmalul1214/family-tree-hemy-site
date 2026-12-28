@@ -42,7 +42,7 @@ window.FAMILY = {
     "title": "Mother's family: Shapira and Hemi",
     "title_he": "משפחת אמא: שפירא והמי",
     "rootId": "P0",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "people": [
     {
@@ -4377,6 +4377,20 @@ window.FAMILY = {
         "P6"
       ],
       "note": "'Sopravvissero al conflitto solo i piroscafi Abbazia e Campidoglio, inizialmente requisiti dagli Alleati e poi noleggiati alla Tirrenia.' In December 1944 the Abbazia reopened the first post-war service between Naples and Cagliari."
+    },
+    {
+      "id": "S24",
+      "kind": "record",
+      "title": "Maariv condolence notice for Joseph Hemi",
+      "date": "1969-02-09",
+      "repository": "National Library of Israel, Historical Jewish Press",
+      "url": "https://www.nli.org.il/he/newspapers/mar/1969/02/09/01/article/50.3",
+      "people": [
+        "P4",
+        "P8"
+      ],
+      "transcription": "למרק המי ולמשפחתו / תנחומים / במות האב / יוסף המי ז״ל / ״מעריב״",
+      "note": "Condolences to Mark Hemy and his family on the death of his father Joseph Hemi, signed by Maariv. Confirms Mark is Joseph's son and was in Israel in 1969."
     }
   ],
   "questions": [
@@ -6255,6 +6269,42 @@ window.FAMILY = {
         "P5"
       ],
       "result": "The אלגרה hits in the January–February, March–April and July–August lists were not read page by page, since Allegra is listed as שמחה on the Kedmah list."
+    },
+    {
+      "date": "2026-12-28",
+      "where": "National Library historical Jewish press (live browser)",
+      "url": "https://www.nli.org.il/he/newspapers/",
+      "query": "יוסף המי; יוסף חמי; Hemy (French, 1910-1959); Joseph Hemy",
+      "people": [
+        "P4",
+        "P8"
+      ],
+      "sources": [
+        "S24"
+      ],
+      "result": "Found Maariv 9.2.1969 condolence notice to Mark Hemy on his father Joseph's death (S24). No 1982 obituary (OCR noise). No Hemy in French Egyptian Jewish papers 1910-1959 except Egyptian minister Hemy Issa Pacha (1940), unrelated."
+    },
+    {
+      "date": "2026-12-28",
+      "where": "Israel State Archives collections search (live browser)",
+      "url": "https://www.archives.gov.il/",
+      "query": "Hemy; המי יוסף; חמי יוסף; Shapira Isidore/Felix/Bernard",
+      "people": [
+        "P4",
+        "P2"
+      ],
+      "result": "No file for Joseph Hemy or Isidore/Felix/Bernard Shapira under any spelling. Only Hemy file is Clement's Egyptian laissez-passer (גל-47971/66), already known."
+    },
+    {
+      "date": "2026-12-28",
+      "where": "BillionGraves, kadisha.biz, JewishGen JOWBR (live browser)",
+      "query": "יוסף חמי Holon; ישראל שפירא Herzliya Pinsker; שמחה המי Herzliya",
+      "people": [
+        "P4",
+        "P2",
+        "P5"
+      ],
+      "result": "Joseph Hemi grave confirmed Holon, d.7.2.1969, father Mordechai (record 12436159), no plot shown; kadisha.biz under maintenance. Simha Hemi Herzliya Pinsker d.12.10.1980 father Yaakov (record 17407573). No Israel Shapira d.~2011 in BillionGraves Herzliya Pinsker; JOWBR results need JewishGen login (credentials rejected); kadisha-herzeliya.co.il did not resolve."
     }
   ]
 };
