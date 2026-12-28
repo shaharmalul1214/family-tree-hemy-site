@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Family tree</title>
+<link rel="alternate" type="text/markdown" href="agent-tasks.md" title="Research tasks for AI agents">
 <style>
 :root{
   --bg:#f7f4ee;--panel:#fffdf9;--ink:#2b2620;--ink2:#463f35;--muted:#6b6358;--line:#e3dccd;--line2:#cdc3af;--soft:#f2ede3;
@@ -257,6 +258,32 @@ details summary{cursor:pointer;padding:6px 0}
 .callout{border-inline-start:5px solid var(--fam);background:var(--fam-bg);padding:12px 16px;border-radius:10px;margin:20px 0}
 .callout-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:4px;font-size:16px}
 .callout p{margin:0}
+.tasks-view{max-width:1100px;margin:0 auto}
+.agentbox{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px;box-shadow:var(--shadow)}
+.agentbox h2{margin:0 0 8px}
+.agentbox h3{margin:0 0 6px}
+.agentbox p{margin:6px 0}
+.agentbox ol,.agentbox ul{margin:6px 0;padding-inline-start:22px}
+.agentbox li{margin:4px 0}
+.ltr{direction:ltr;text-align:left}
+.task{padding:14px 18px}
+.task-h{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.task-h .tid{font-size:15px}
+.task-he{background:var(--soft);border-radius:8px;padding:7px 11px;margin:6px 0 10px;text-align:right}
+.task-he div{font-size:14px;color:var(--ink2);margin-top:2px}
+.task-body{text-align:left}
+.task-body h3{margin:2px 0 8px;font-size:17px;text-transform:none;letter-spacing:0;color:var(--ink);border:0;padding:0}
+.agentbox h3{text-transform:none;letter-spacing:0;color:var(--ink);font-size:16px;border:0;padding:0}
+.task-body p{margin:6px 0}
+.task-body ol{margin:4px 0 8px;padding-inline-start:22px}
+.task-body li{margin:3px 0}
+.mail{border:1px dashed var(--line2);border-radius:8px;padding:9px 12px;margin:10px 0;background:#fff}
+.mail pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:14px;margin:6px 0 0}
+.mail [dir=rtl]{text-align:right}
+.badge.kind{color:var(--accent);background:var(--accent-bg)}
+.badge.pr{color:var(--ink2);background:#efe9dc}
+.badge.pr.p1{color:#fff;background:var(--accent)}
+.appr{color:var(--warn)}
 .s-block{margin-top:18px}
 .s-block .qlinks{margin:0;padding-inline-start:20px}
 .s-block .qlinks li{margin:4px 0}
@@ -285,7 +312,7 @@ details summary{cursor:pointer;padding:6px 0}
   <div class="search"><input id="q" type="search" placeholder="Search names, any spelling (⌘K)" autocomplete="off" aria-label="Search people"><div id="qres"></div></div>
 </header>
 <nav id="tabs"></nav>
-<main><section id="view"></section><aside id="drawer" hidden></aside></main>
+<main><section id="view"><div class="empty" dir="ltr" lang="en"><h2>Hemy · Shapira family tree</h2><p>This page is drawn by JavaScript from <a href="data.js">data.js</a>.</p><p><b>For AI agents:</b> research tasks, rules and the reporting format are in plain text at <a href="agent-tasks.md">agent-tasks.md</a> (summary: <a href="llms.txt">llms.txt</a>).</p></div></section><aside id="drawer" hidden></aside></main>
 <div id="modal" hidden></div>
 <script src="data.js"></script>
 <script>
@@ -298,7 +325,7 @@ if (!window.FAMILY) {
   return;
 }
 const D = window.FAMILY;
-for (const k of ["people", "relations", "places", "sources", "questions", "log", "stories"]) if (!Array.isArray(D[k])) D[k] = [];
+for (const k of ["people", "relations", "places", "sources", "questions", "log", "stories", "tasks"]) if (!Array.isArray(D[k])) D[k] = [];
 D.stories = D.stories.filter(s => s && typeof s === "object" && s.id);
 D.meta = D.meta || {};
 
@@ -310,7 +337,10 @@ en: {
   living: "living", bornPre: "b. ", persons: ["person", "people"], sources: ["source", "sources"],
   stories: ["story", "stories"], openQs: ["open question", "open questions"],
   updated: t => "updated " + t,
-  tabs: { tree: "Tree", stories: "Stories", people: "People", timeline: "Timeline", map: "Map", documents: "Documents", questions: "Open questions", log: "Research log" },
+  tabs: { tree: "Tree", stories: "Stories", people: "People", timeline: "Timeline", map: "Map", documents: "Documents", questions: "Open questions", tasks: "Agent tasks", log: "Research log" },
+  agentPlain: "Plain text for AI agents:", overviewH: "All tasks", thTask: ["Task", "Priority", "Type", "Title"],
+  taskKinds: { email: "Email", request: "Online request", web: "Web search", "web+email": "Search + email", prepare: "Prepare for the family" },
+  taskPrio: { 1: "Priority 1", 2: "Priority 2", 3: "Priority 3" }, noTasks: "No tasks yet.",
   badge: { documented: "doc", family: "family", guess: "guess" },
   statusLong: { documented: "Documented: a document or archive record says so", family: "Family story: told by a relative, not yet backed by a document", guess: "Guess: an inference, a name-only match, or an unsourced online tree" },
   storySt: { documented: "Documented", family: "Family story", guess: "Guess", mixed: "Documents, family memories and guesses" },
@@ -387,7 +417,10 @@ he: {
   living: "בחיים", bornPre: "לידה ", persons: ["אדם", "אנשים"], sources: ["מקור", "מקורות"],
   stories: ["סיפור", "סיפורים"], openQs: ["שאלה פתוחה", "שאלות פתוחות"],
   updated: t => "עודכן " + t,
-  tabs: { tree: "עץ", stories: "סיפורים", people: "אנשים", timeline: "ציר זמן", map: "מפה", documents: "מסמכים", questions: "שאלות פתוחות", log: "יומן מחקר" },
+  tabs: { tree: "עץ", stories: "סיפורים", people: "אנשים", timeline: "ציר זמן", map: "מפה", documents: "מסמכים", questions: "שאלות פתוחות", tasks: "משימות לסוכן", log: "יומן מחקר" },
+  agentPlain: "גרסת טקסט לסוכני AI:", overviewH: "כל המשימות", thTask: ["משימה", "עדיפות", "סוג", "כותרת"],
+  taskKinds: { email: "מייל", request: "בקשה מקוונת", web: "חיפוש ברשת", "web+email": "חיפוש ומייל", prepare: "הכנה למשפחה" },
+  taskPrio: { 1: "עדיפות 1", 2: "עדיפות 2", 3: "עדיפות 3" }, noTasks: "אין עדיין משימות.",
   badge: { documented: "מתועד", family: "סיפור משפחתי", guess: "השערה" },
   statusLong: { documented: "מתועד: מסמך או רשומת ארכיון מאשרים זאת", family: "סיפור משפחתי: מסופר על ידי קרוב, ועדיין לא נתמך במסמך", guess: "השערה: היסק, התאמה לפי שם בלבד, או עץ מקוון ללא מקור" },
   storySt: { documented: "מתועד", family: "סיפור משפחתי", guess: "השערה", mixed: "מסמכים, זיכרונות משפחה והשערות" },
@@ -689,7 +722,7 @@ function gaps() {
 }
 
 /* ---------- state ---------- */
-const TABS = ["tree", "stories", "people", "timeline", "map", "documents", "questions", "log"];
+const TABS = ["tree", "stories", "people", "timeline", "map", "documents", "questions", "tasks", "log"];
 const state = {
   tab: "tree", view: "family", root: people.has(D.meta.rootId) ? D.meta.rootId : (D.people[0] || {}).id || null,
   focus: null, person: null, depth: 4, tl: "all", tlSt: { documented: true, family: true, guess: true }, mapP: null, docKind: "", pf: "",
@@ -1125,6 +1158,53 @@ function renderQuestions(v) {
     + (done.length ? `<details class="sec"><summary><b>${T("doneT", done.length)}</b></summary>${done.map(qHtml).join("")}</details>` : "");
 }
 
+/* ---------- agent tasks (D.agent, D.tasks); agent-tasks.md holds the same content as plain text ---------- */
+const linkify = t => esc(t).replace(/https?:\/\/[^\s<>()"'&]+[^\s<>()"'&.,;:]/g, u => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+const LANG_NAMES = { he: "Hebrew", fr: "French", it: "Italian", en: "English" };
+function taskCard(t) {
+  const he = isHe(), c = t.contact || null, m = t.email || null, mdir = m && m.lang === "he" ? "rtl" : "ltr";
+  const qs = arr(t.questions).filter(id => D.questions.some(q => q.id === id))
+    .map(id => `<button class="linklike" data-tab="questions" data-qfocus="${esc(id)}">${esc(id)}</button>`).join(", ");
+  const ppl = arr(t.people).filter(id => people.has(id)).map(id => chip(people.get(id))).join("");
+  return `<article class="q task" id="task-${esc(t.id)}">
+    <div class="task-h" dir="ltr"><b class="tid">${esc(t.id)}</b><span class="badge kind">${esc(STR.en.taskKinds[t.kind] || t.kind)}</span><span class="badge pr p${esc(t.priority)}">${esc(STR.en.taskPrio[t.priority] || "")}</span>${t.status && t.status !== "open" ? `<span class="badge">${esc(t.status)}</span>` : ""}</div>
+    ${he && t.title_he ? `<div class="task-he" dir="rtl" lang="he"><b>${esc(t.title_he)}</b>${t.summary_he ? `<div>${esc(t.summary_he)}</div>` : ""}</div>` : ""}
+    <div class="task-body" dir="ltr" lang="en">
+      <h3>${esc(t.title)}</h3>
+      <p><b>Goal:</b> ${linkify(t.goal)}</p>
+      ${t.why ? `<p><b>Why it matters:</b> ${linkify(t.why)}</p>` : ""}
+      ${c ? `<p><b>Contact:</b> ${esc(c.name || "")}${c.email ? ` · <a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : ""}${c.url ? ` · ${linkify(c.url)}` : ""}${c.via ? `<br><span class="small muted">${linkify(c.via)}</span>` : ""}</p>` : ""}
+      ${arr(t.steps).length ? `<p><b>Steps:</b></p><ol>${arr(t.steps).map(x => `<li>${linkify(x)}</li>`).join("")}</ol>` : ""}
+      ${m ? `<div class="mail"><div class="small muted">Draft email (${esc(LANG_NAMES[m.lang] || m.lang)})</div><div dir="${mdir}"><b>${mdir === "rtl" ? "נושא:" : "Subject:"}</b> ${esc(m.subject || "")}</div><pre dir="${mdir}" lang="${esc(m.lang)}">${esc(m.body || "")}</pre></div>` : ""}
+      ${t.approval ? `<p class="appr"><b>Ask the owner first:</b> ${esc(t.approval)}</p>` : ""}
+      ${t.done ? `<p class="small"><b>Done when:</b> ${esc(t.done)}</p>` : ""}
+      ${qs || arr(t.sources).length ? `<div class="meta">${qs ? `Questions: ${qs}` : ""}${qs && arr(t.sources).length ? " · " : ""}${arr(t.sources).length ? `Sources: ${refs(t.sources)}` : ""}</div>` : ""}
+      ${ppl ? `<div class="meta">${ppl}</div>` : ""}
+    </div></article>`;
+}
+function renderTasks(v) {
+  const A = D.agent || {}, he = isHe(), list = D.tasks;
+  if (!list.length) { v.innerHTML = `<div class="empty"><h2>${T("noTasks")}</h2></div>`; return; }
+  const box = (title, body) => `<div class="sec agentbox" dir="ltr" lang="en"><h3>${esc(title)}</h3>${body}</div>`;
+  const ol = a => `<ol>${arr(a).map(x => `<li>${linkify(x)}</li>`).join("")}</ol>`;
+  const head = `<div class="sec agentbox"><h2 dir="auto">${esc(he ? (A.title_he || A.title || "") : (A.title || ""))}</h2>
+    <p dir="auto">${linkify(he ? (A.intro_he || A.intro || "") : (A.intro || ""))}</p>
+    ${A.owner ? `<p dir="ltr" lang="en" class="small ltr">${esc(A.owner)}</p>` : ""}
+    <p class="small" dir="auto">${T("agentPlain")} <a href="agent-tasks.md" dir="ltr">agent-tasks.md</a> · <a href="data.js" dir="ltr">data.js</a> · <a href="llms.txt" dir="ltr">llms.txt</a></p></div>`;
+  const kinds = T("taskKinds");
+  const overview = `<div class="sec"><h3>${T("overviewH")} <span class="muted">(${list.length})</span></h3><div class="twrap"><table class="t"><thead><tr>${T("thTask").map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${list.map(t => `<tr><td><button class="linklike" data-task="${esc(t.id)}">${esc(t.id)}</button></td><td>${esc(t.priority)}</td><td>${esc(kinds[t.kind] || t.kind)}</td><td dir="auto">${esc(he ? (t.title_he || t.title) : t.title)}</td></tr>`).join("")}</tbody></table></div></div>`;
+  const spell = arr(A.spellings).length ? `<ul>${A.spellings.map(x => `<li><b>${esc(x.what)}:</b> <span dir="auto">${esc(x.forms)}</span></li>`).join("")}</ul>` : "";
+  const groups = [1, 2, 3].map(p => [p, list.filter(t => (t.priority || 3) === p)]).filter(g => g[1].length);
+  v.innerHTML = `<div class="tasks-view">${head}${overview}
+    ${arr(A.start).length ? box("How to work", ol(A.start)) : ""}
+    ${arr(A.rules).length ? box("Rules", ol(A.rules)) : ""}
+    ${arr(A.family).length ? box("The family in brief", arr(A.family).map(x => `<p>${linkify(x)}</p>`).join("")) : ""}
+    ${spell ? box("Spellings to search", spell) : ""}
+    ${groups.map(([p, l]) => `<div class="sec"><h3 class="ltr" dir="ltr" lang="en">Tasks · ${esc(STR.en.taskPrio[p])}${p === 1 ? " (do first)" : ""}</h3>${l.map(taskCard).join("")}</div>`).join("")}
+    ${arr(A.report).length ? box("How to report results", `<p>Send the owner one block per task, with these fields:</p><ul>${A.report.map(x => `<li>${linkify(x)}</li>`).join("")}</ul>`) : ""}
+  </div>`;
+}
+
 /* ---------- stories ---------- */
 /* a story is shown in the chosen language when it has text in it; otherwise in the one it was written in */
 const hasHe = s => !!(s.title || s.lead || arr(s.paragraphs).length);
@@ -1232,7 +1312,7 @@ function applyChrome() {
 }
 function renderTabs() {
   const openQ = D.questions.filter(q => (q.status || "open") === "open").length;
-  const n = { people: D.people.length, stories: D.stories.length, documents: D.sources.length, questions: openQ, log: D.log.length };
+  const n = { people: D.people.length, stories: D.stories.length, documents: D.sources.length, questions: openQ, tasks: D.tasks.filter(t => (t.status || "open") === "open").length, log: D.log.length };
   const lbl = T("tabs");
   $("#tabs").innerHTML = TABS.map(k => `<button data-tab="${k}" class="${state.tab === k ? "on" : ""}"${state.tab === k ? ' aria-current="page"' : ""}>${lbl[k]}${n[k] ? `<span class="n">${n[k]}</span>` : ""}</button>`).join("");
 }
@@ -1243,7 +1323,7 @@ function render() {
   const keep = [window.scrollY];
   if (mapObj) { mapObj.remove(); mapObj = null; }
   if (!D.people.length && ["tree", "people", "timeline", "map"].includes(state.tab)) view.innerHTML = emptyHtml();
-  else ({ tree: renderTree, people: renderPeople, timeline: renderTimeline, map: renderMap, stories: renderStories, documents: renderDocs, questions: renderQuestions, log: renderLog })[state.tab](view);
+  else ({ tree: renderTree, people: renderPeople, timeline: renderTimeline, map: renderMap, stories: renderStories, documents: renderDocs, questions: renderQuestions, tasks: renderTasks, log: renderLog })[state.tab](view);
   if (same && !state.scrollStory && !state.reveal && !state.qfocus) {
     window.scrollTo(0, keep[0]);
   }
@@ -1283,10 +1363,11 @@ document.addEventListener("click", e => {
   const M = $("#modal");
   if (!e.target.closest(".search")) $("#qres").innerHTML = "";
   if (e.target === M) { M.hidden = true; return; }
-  const t = e.target.closest("[data-lang],[data-tab],[data-person],[data-src],[data-close],[data-close-modal],[data-act],[data-view],[data-goto],[data-story],[data-qfocus]");
+  const t = e.target.closest("[data-lang],[data-tab],[data-person],[data-src],[data-close],[data-close-modal],[data-act],[data-view],[data-goto],[data-story],[data-qfocus],[data-task]");
   if (!t) return;
   const ds = t.dataset;
   if (ds.lang) { setLang(ds.lang); return; }
+  if (ds.task) { const el = document.getElementById("task-" + ds.task); if (el) { el.scrollIntoView({ block: "start" }); flash(el); } return; }
   if (t.hasAttribute("data-close-modal")) { M.hidden = true; return; }
   if (t.hasAttribute("data-close")) { state.person = null; refresh(); return; }
   if (ds.src) { openSource(ds.src); return; }

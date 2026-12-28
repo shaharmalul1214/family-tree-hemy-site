@@ -1,0 +1,12 @@
+# Hemy (Hemi) and Shapira family tree
+
+> Genealogical research site in Hebrew and English: an interactive tree with sources, documents, stories, open questions and a research log. Every fact is marked documented, family story or guess. The page is drawn by JavaScript from data.js.
+
+## For AI agents
+
+- [Research tasks for AI agents](agent-tasks.md): concrete tasks (emails to archives, online requests, searches), rules, the family in brief, spellings, and the reporting format. Start here.
+- [All data](data.js): `window.FAMILY = {...}` (JSON) with people, relations, places, sources, questions, stories, research log, agent instructions and tasks.
+
+## Site
+
+- [Interactive site](index.html): tabs for the tree, stories, people, timeline, map, documents, open questions, agent tasks and research log.

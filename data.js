@@ -6306,5 +6306,860 @@ window.FAMILY = {
       ],
       "result": "Joseph Hemi grave confirmed Holon, d.7.2.1969, father Mordechai (record 12436159), no plot shown; kadisha.biz under maintenance. Simha Hemi Herzliya Pinsker d.12.10.1980 father Yaakov (record 17407573). No Israel Shapira d.~2011 in BillionGraves Herzliya Pinsker; JOWBR results need JewishGen login (credentials rejected); kadisha-herzeliya.co.il did not resolve."
     }
+  ],
+  "agent": {
+    "updated": "2026-12-28",
+    "title": "Research tasks for AI agents",
+    "title_he": "משימות מחקר לסוכן AI",
+    "intro_he": "משימות מחקר מוגדרות לסוכן AI עם גישה לדואר אלקטרוני ולאינטרנט: למי לכתוב ומה לבקש, איפה לחפש, מה דורש אישור, ואיך לדווח על התוצאות. הפירוט כתוב באנגלית, והמיילים מנוסחים בשפת הנמען. אותו תוכן נמצא גם כקובץ טקסט פשוט, agent-tasks.md.",
+    "intro": "Concrete research tasks for an AI agent with email and web access, working for the site owner: whom to write to and what to ask, where to search, what needs the owner's approval, and how to report results. Everything here is also available as plain text in agent-tasks.md, and all data is in data.js (window.FAMILY, JSON).",
+    "owner": "The site owner is a great-grandchild of Joseph and Simha (Allegra) Hemy, through their daughter Sharina ('Nina') Shapira née Hemy, born in Alexandria in 1930 and living. As Joseph and Simha's daughter, Sharina is the first-degree relative for their records.",
+    "start": [
+      "Read the rules and the family summary below; details and sources for every person are in data.js.",
+      "Work by priority (1 first). Combine all requests to the same institution into one email.",
+      "Before searching, check the research log (the 'Research log' tab, or log in data.js): many sources were already searched, including searches with no result. Sources that blocked automated access from the maintainer's machine are worth trying if you can reach them normally: National Library of Israel newspapers and catalogue, Israel State Archives catalogue, Antenati, Gallica, HathiTrust, burial-society locators (kadisha.biz, Herzliya), BillionGraves, Find a Grave, MyHeritage, Geni, Geneanet, nebidaniel.org.",
+      "Report every result in the format at the end of this page."
+    ],
+    "rules": [
+      "Act for the site owner. Send emails from the owner's account, signed with the owner's name. Keep them short and courteous and write in the recipient's language. Drafts are provided: adapt them, but never add facts that are not on this site.",
+      "Ask the owner before you: pay any fee; give a postal address, phone number or ID number; create an account in the owner's name; contact private individuals (relatives, genealogists, family-tree managers, Henry Rousso); post on forums or social media.",
+      "Never send ID numbers. Share only the details given in the task.",
+      "Respect access rules: do not bypass logins, paywalls, CAPTCHAs or bot blocks. If a source refuses access, report it and move on.",
+      "Cite every finding exactly: title, archive, reference or call number, page/row, date, URL. Mark it documented (seen in a record, document, gravestone or book), family (family tradition) or guess (a name or date match).",
+      "A name match alone is not proof. State what fits and what conflicts, and never present a guess as fact.",
+      "Search every spelling (list below), in Hebrew and Latin letters.",
+      "Log every search, including those with no result.",
+      "If an institution has not replied after 4 weeks, send one polite follow-up.",
+      "You cannot edit this site. Send results to the owner in the format below; they will be added to the site."
+    ],
+    "family": [
+      "Joseph Hemi (Hemy, Hami; Italian Giuseppe), 3.2.1888 – 7.2.1969, buried in Holon. Son of Mordechai Hami, a copyist and illustrator of Hebrew books, and Sara née Mizrahi; Mordechai was the son of Felix (or Yitzhak) Hami. Probably an Italian national, possibly born in Haifa (unconfirmed). Siblings reported: Clara (born 1864; married Joseph Breit, Beirut 1881), Rahamim (born 1884), Azar/Elazar (money changer in Cairo; wife Masouda), Victoria, Rachma and Machtua. Flor and Esther were either his sisters or Azar's daughters (Q57).",
+      "His wife Simha (Allegra) née Elazra/Lazra, born about 1894, died 12.10.1980, buried in Herzliya. Daughter of Yaakov and Hanna, who according to the family were murdered in Tiberias; she was sent to Egypt as a child and worked there as a seamstress. Her birthplace was recorded as Casablanca in 1951; the family says Tiberias or Safed (Q30, Q53).",
+      "Their children, born in Egypt: a first daughter (1912, died within days), Jacquitto (1913), Marc (1914), Felix (1920), Elio (1922), Annette (1924; married Albert Rousso; France from 1961), Clement (1926; Israel 1949), Lola (1929; married Jacques Swery) and Sharina 'Nina' (1930; Israel 1951; living).",
+      "Sharina married Israel (Isidore) Shapira, born in Cairo on 10.2.1931, died about 2011, buried in the old Herzliya cemetery. His parents were Bernard and Sharina Shapira; Bernard is probably the Bernard Shapira, born 1894, son of Isidore and Sarah-Leah, who came from Egypt by plane on 13.1.1957 (Q40)."
+    ],
+    "spellings": [
+      {
+        "what": "Hemi (Joseph's surname)",
+        "forms": "Hemy, Hémy, Hemi, Hami, Hamy, Chami, Khami, Chemi, Hemmy; Giuseppe Hemy; המי, חמי, חאמי, האמי. In 1912 possibly 'Joseph Mordoh' (Mordoh for his father Mordechai)."
+      },
+      {
+        "what": "Simha's maiden name",
+        "forms": "Elazra, Lazra, Lazrah, La'azra, Elezra, Alezra, Lezra, Elazri; אלעזרא, לזרה, לעזרא, אלעזרי. Alazraki is a different name."
+      },
+      {
+        "what": "Simha",
+        "forms": "Semha, Simha, Simcha, Allegra, Alegra, Alegria; שמחה, אליגרה, אלגרה."
+      },
+      {
+        "what": "Shapira",
+        "forms": "Shapiro, Schapira, Chapira, Schapiro; שפירא, שפירו. Israel = Isidore; Saadia = Felix; on Hebrew records Bernard may appear as Dov, Ber or Baruch."
+      },
+      {
+        "what": "Other names",
+        "forms": "Sharina = Sarina, Serina, Nina; Clement = Clem, Climan (קלם, קלימן); Jacquitto = Jacques; Elio = Elie; Rousso = Russo; Swery = Souery, Sweiry; Aburabia = Abourabia (אבורביע, אבו רביע); Breit."
+      }
+    ],
+    "report": [
+      "task: the task id (for example A2)",
+      "date",
+      "action: searched / email sent / reply received / request submitted / blocked",
+      "where: institution or website, with URL",
+      "query: what was searched or asked, with the spellings tried",
+      "result: what was found, or 'nothing found'",
+      "findings: for each new fact, the person id (or 'new person'), the fact, its status (documented / family / guess), the full source citation, and what fits and what conflicts",
+      "files: names of saved images or PDFs (YYYY-MM-DD_institution_subject.ext)",
+      "next: follow-up needed, and when"
+    ]
+  },
+  "tasks": [
+    {
+      "id": "A1",
+      "priority": 1,
+      "kind": "request",
+      "status": "open",
+      "title": "Order Annette Hemy's full death certificate (Paris 16e, 2017)",
+      "title_he": "להזמין את תעודת הפטירה המלאה של אנט המי (פריז, 2017)",
+      "summary_he": "בתעודה המלאה רשומים שמות ההורים ובן הזוג. היא תאשר שזו אנט, אחותה של נינה, ואולי תראה איך נרשם בצרפת שם הנעורים של שמחה. ההזמנה בחינם, אבל התעודה נשלחת בדואר ולכן צריך כתובת למשלוח.",
+      "goal": "Obtain the full copy (copie intégrale) of death act no. 1430, Paris 16e arrondissement: Annette HEMY (married name probably ROUSSO), born 29 June 1924 in Alexandria, Egypt, died 7 December 2017 (French register of deaths, S18).",
+      "why": "A French full death certificate names the parents and the spouse. Expected: Joseph Hemy and Simha (Allegra) née Elazra/Lazra; spouse Albert Rousso. It would confirm the match (Q52), help with Q43, and give an independent spelling of Simha's maiden name.",
+      "contact": {
+        "name": "Mairie du 16e arrondissement de Paris, état civil",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R42838",
+        "via": "Free online service 'Demande d'acte de décès (survenu en France)'. Rules: https://www.service-public.gouv.fr/particuliers/vosdroits/F1444 (anyone may request a death certificate, free of charge; never use paid intermediary sites)."
+      },
+      "steps": [
+        "Ask the owner which postal address to use: the certificate is sent by post.",
+        "Submit the online request (or a letter to the mairie) for a 'copie intégrale', not an extract, giving: HEMY Annette, died 7 December 2017 in Paris 16e, act no. 1430, born 29 June 1924 in Alexandria (Egypt).",
+        "Record the request number and date.",
+        "When the certificate arrives, transcribe the names of the parents and the spouse, the last address and the informant."
+      ],
+      "approval": "The owner's postal address.",
+      "done": "The request is submitted and its number recorded.",
+      "questions": [
+        "Q52",
+        "Q43"
+      ],
+      "people": [
+        "P11",
+        "P22",
+        "P4",
+        "P5"
+      ],
+      "sources": [
+        "S18"
+      ]
+    },
+    {
+      "id": "A2",
+      "priority": 1,
+      "kind": "email",
+      "status": "open",
+      "title": "Nebi Daniel Association: search the Alexandria Jewish community registers",
+      "title_he": "עמותת נבי דניאל: חיפוש ברישומי הקהילה היהודית באלכסנדריה",
+      "summary_he": "נישואי יוסף ושמחה, הלידה והמוות של הבת הבכורה ב-1912, לידות הילדים, ושם המשפחה של העד מ-1935 (יוסף בן מרדכי, יליד חיפה, נתין איטלקי).",
+      "goal": "Ask the association, which works to preserve the records of the Jewish community of Alexandria and open them to descendants, whether the registers can be searched for the Hemy family, and on what terms.",
+      "why": "The marriage record would name Simha's parents and perhaps her birthplace (Q30, Q50); the children's birth records would show where the family lived (Q55); the 1935 entry may show whether the witness born in Haifa is Joseph (Q51).",
+      "contact": {
+        "name": "Association Internationale Nebi Daniel",
+        "url": "https://www.nebidaniel.org/",
+        "via": "Use the contact email or form published on the site (the site did not load from the maintainer's network)."
+      },
+      "steps": [
+        "Find the current contact address on nebidaniel.org.",
+        "Send the draft below (French; English is also fine).",
+        "If they ask for a fee or for a request signed by a family member, ask the owner."
+      ],
+      "email": {
+        "lang": "fr",
+        "subject": "Recherche généalogique – famille HEMY (Hami), Alexandrie, 1910–1935",
+        "body": "Madame, Monsieur,\n\nJe recherche les traces de mon arrière-grand-père, Joseph HEMY (aussi Hemi ou Hami ; Giuseppe en italien), né le 3 février 1888, fils de Mordechai Hami et de Sara Mizrahi, et de son épouse Simha (Allegra), née ELAZRA ou LAZRA vers 1894, fille de Yaakov et de Hanna. La famille a vécu à Alexandrie puis au Caire ; Joseph était probablement de nationalité italienne.\n\nLes registres de la communauté israélite d'Alexandrie permettent-ils de retrouver les actes suivants, et votre association peut-elle aider à en obtenir copie ?\n1. Le mariage de Joseph et Simha, vers 1910–1912 (la Revue Israélite d'Égypte du 1er avril 1912 annonce le mariage « Joseph Mordoh – Simha Elazra »).\n2. La naissance et le décès de leur première fille, en 1912.\n3. La naissance de leurs enfants, notamment Annette (29 juin 1924) et Sarina, dite Nina (15 novembre 1930), nées à Alexandrie, ainsi que Jacquitto (1913), Marc (1914), Felix (1920), Elio (1922), Clément (1926) et Lola (1929).\n4. L'autorisation de mariage n° 963 du 10 février 1935 : l'index de Mme Mathilde Tagger mentionne un témoin « Youssef, fils de Mordoch, 46 ans, né à Haïfa, Italien ». Le registre original donne-t-il son nom de famille ?\n5. D'éventuelles inhumations HEMY ou HAMI dans les cimetières juifs d'Alexandrie.\n\nMerci de m'indiquer les conditions (délais, frais éventuels) ; c'est volontiers que je soutiendrai le travail de l'association.\n\nAvec mes remerciements,\n[Nom]"
+      },
+      "approval": "Any fee, or a request signed by a family member.",
+      "done": "The email is sent and the reply logged.",
+      "questions": [
+        "Q50",
+        "Q55",
+        "Q51",
+        "Q30"
+      ],
+      "people": [
+        "P4",
+        "P5",
+        "P55",
+        "P11",
+        "P3"
+      ],
+      "sources": [
+        "S16",
+        "S17"
+      ]
+    },
+    {
+      "id": "A3",
+      "priority": 1,
+      "kind": "prepare",
+      "status": "open",
+      "title": "Prepare the Israeli population-registry extract requests (Joseph, Simha, Israel)",
+      "title_he": "להכין לבני המשפחה את הבקשות לתמציות רישום (יוסף, שמחה, ישראל)",
+      "summary_he": "בתמצית רישום מופיעים ארץ הלידה, שמות ההורים ותאריך הכניסה לארץ. זה הסיכוי הטוב ביותר לפתור איפה נולדה שמחה ומתי עלה יוסף. רק קרוב מדרגה ראשונה יכול להגיש, ולכן הסוכן רק מכין הוראות.",
+      "goal": "Population-registry extracts (תמצית רישום) of three deceased people: Joseph Hemi (died 7.2.1969), Simha (Allegra) Hemi (died 12.10.1980) and Israel (Isidore) Shapira (died about 2011). They show the country of birth, the parents' names and the date of entry into Israel.",
+      "why": "The best available record for Simha's birthplace (Q30, Q53), Joseph's arrival and parents (Q25, Q33), and Israel's parents and arrival (Q5, Q9, Q40).",
+      "contact": {
+        "name": "Population and Immigration Authority (רשות האוכלוסין וההגירה)",
+        "url": "https://www.gov.il/he/departments/population_and_immigration_authority",
+        "via": "Current procedure on gov.il and kolzchut.org.il"
+      },
+      "steps": [
+        "Find the current procedure for a relative to obtain the registry extract of a deceased person: who may apply, online or in person, forms, documents, fees, processing time.",
+        "Write a one-page how-to in Hebrew for the family: Sharina applies for her parents; Sharina or her children apply for Israel.",
+        "Send it to the owner only. Do not apply yourself, and do not ask for or handle ID numbers."
+      ],
+      "approval": "The owner passes the how-to to the family.",
+      "done": "The how-to is delivered to the owner.",
+      "questions": [
+        "Q33",
+        "Q9",
+        "Q25",
+        "Q30"
+      ],
+      "people": [
+        "P4",
+        "P5",
+        "P2",
+        "P3"
+      ],
+      "sources": []
+    },
+    {
+      "id": "A4",
+      "priority": 1,
+      "kind": "web+email",
+      "status": "open",
+      "title": "Herzliya burial society: records of Israel Shapira (about 2011) and Simha Hemi (1980)",
+      "title_he": "חברה קדישא הרצליה: רשומות הקבורה של ישראל שפירא ושמחה המי",
+      "summary_he": "שם האב ברשומה או על המצבה של ישראל יבדוק אם ברנרד שעלה ב-1957 הוא אביו. מבקשים גם את תאריך הפטירה המדויק ואת מיקום הקברים.",
+      "goal": "Exact date of death, plot and father's name for Israel (Isidore) Shapira, born in Cairo on 10.2.1931, died about 2011, buried in the old Herzliya cemetery (Pinsker Street); and the plot of Simha Hemi, daughter of Yaakov, died 2 Heshvan 5741 (12.10.1980).",
+      "why": "Israel's father's name tests the 1957 Bernard Shapira candidate (Q40) and closes Q6 and Q10. A burial record may also give Simha's country of birth.",
+      "contact": {
+        "name": "Herzliya burial society (חברה קדישא הרצליה)",
+        "url": "https://www.kadisha-herzeliya.co.il/",
+        "via": "Online deceased locator and contact details on the site; look up the society's current site if this address fails."
+      },
+      "steps": [
+        "Search the Herzliya burial society's locator and other grave indexes (BillionGraves 'Herzliya Pinsker Old Cemetery', JewishGen JOWBR cemetery ISR-11394) for שפירא ישראל and for שמחה or אליגרה with המי or חמי.",
+        "Save the record or the gravestone photo; note the plot, the dates and the father's name.",
+        "If the online search fails, send the email below."
+      ],
+      "email": {
+        "lang": "he",
+        "subject": "בקשת מידע על קבורה: ישראל שפירא ושמחה המי, בית העלמין הישן בהרצליה",
+        "body": "שלום רב,\n\nאנו עורכים מחקר על תולדות המשפחה ומבקשים מידע על שני קברים בבית העלמין הישן בהרצליה (רחוב פינסקר):\n1. ישראל (איזידור) שפירא, יליד קהיר, 10.2.1931, נפטר כנראה בשנת 2011.\n2. שמחה (אליגרה) המי, בת יעקב, נפטרה ב' בחשוון תשמ\"א (12.10.1980).\n\nנודה לכם אם תוכלו למסור את תאריכי הפטירה והקבורה, את מיקום הקבר (גוש, חלקה, שורה ומספר) ואת שם האב כפי שנרשם, ואם נרשמה, גם את ארץ הלידה.\n\nבתודה,\n[שם]"
+      },
+      "done": "Both records are found, or the email is sent and the reply logged.",
+      "questions": [
+        "Q6",
+        "Q10",
+        "Q40"
+      ],
+      "people": [
+        "P2",
+        "P5",
+        "P17"
+      ],
+      "sources": [
+        "S14",
+        "S9"
+      ]
+    },
+    {
+      "id": "A5",
+      "priority": 1,
+      "kind": "web",
+      "status": "open",
+      "title": "Find Flor Hemi (born about 1898, arrived 1957) and her father's name",
+      "title_he": "למצוא את פלור המי (ילידת 1898 בערך, עלתה ב-1957) ואת שם אביה",
+      "summary_he": "שם האב על המצבה יכריע אם פלור הייתה אחותו של יוסף (בת מרדכי) או בת אחיו עזר.",
+      "goal": "Find the grave or other Israeli records of Flor Hemi, born about 1898, who came from Egypt on the ship Hermes on 10.5.1957 with her son-in-law Joseph Aburabia (born 1919) and his wife Fortuna (born 1920) (S20).",
+      "why": "Her father's name decides Q57: a daughter of Mordechai would be Joseph's sister; a daughter of Azar (Elazar) would be Joseph's niece (also Q56).",
+      "steps": [
+        "Search Israeli grave indexes (burial-society locators across Israel, BillionGraves, JOWBR) for פלור, פלורה or זהרה with המי, חמי or חאמי, and for the Aburabia family (אבורביע, אבו רביע, אבורביה, Aburabia, Abourabia), especially Joseph (born 1919) and Fortuna (born 1920); Flor may be buried near them.",
+        "Record the inscription: father's name, dates and any married surname."
+      ],
+      "done": "Her grave or another record naming her father is found, or the search is logged as empty.",
+      "questions": [
+        "Q56",
+        "Q57"
+      ],
+      "people": [
+        "P56",
+        "P57",
+        "P70",
+        "P62"
+      ],
+      "sources": [
+        "S20"
+      ]
+    },
+    {
+      "id": "A6",
+      "priority": 1,
+      "kind": "web",
+      "status": "open",
+      "title": "Historical press: the murder of Yaakov and Hanna in Tiberias",
+      "title_he": "עיתונות היסטורית: הרצח של יעקב וחנה בטבריה",
+      "summary_he": "לחפש דיווח מהתקופה (בערך 1895–1910) על רצח זוג יהודי בטבריה. דיווח כזה יכול לתת את שם המשפחה, את המוצא ואת התאריך.",
+      "goal": "Find a contemporary report of the murder of a Jewish couple, Yaakov and Hanna, in Tiberias, roughly 1895–1910. Their daughter Simha, born about 1894, was then sent to Egypt as a child.",
+      "why": "A report would give the family's surname, origin (for example Moroccan) and the date: key evidence for where Simha was born (Q30, Q53).",
+      "contact": {
+        "name": "National Library of Israel – Historical Jewish Press",
+        "url": "https://www.nli.org.il/he/newspapers",
+        "via": "Full-text search (it blocked automated access from the maintainer's machine)"
+      },
+      "steps": [
+        "Hebrew papers (HaZvi, HaOr, Hashkafa, Havatzelet, HaMelitz, HaZefira, Moriah, HaHerut): search טבריה with רצח, נרצח, נרצחו or רוצחים, and with יעקב, חנה, לזרה, אלעזרא, מערבי or מוגרבי.",
+        "French: 'Tibériade' with 'assassinat' or 'assassinés' in the Bulletin de l'Alliance Israélite Universelle and L'Univers israélite (AIU digital library, Gallica). English: 'Tiberias' with 'murder' in the Jewish Chronicle, if accessible.",
+        "Save page images with full citations (paper, date, page)."
+      ],
+      "done": "A report is found, or the searches are logged.",
+      "questions": [
+        "Q53",
+        "Q54",
+        "Q30"
+      ],
+      "people": [
+        "P19",
+        "P20",
+        "P5"
+      ],
+      "sources": []
+    },
+    {
+      "id": "A7",
+      "priority": 1,
+      "kind": "web+email",
+      "status": "open",
+      "title": "National Library of Israel: Mordechai Hami's manuscripts and their colophons",
+      "title_he": "הספרייה הלאומית: כתבי היד של מרדכי חאמי והקולופונים שלהם",
+      "summary_he": "תאריכים, מקומות ושמות בני משפחה בכתבי היד יכולים לגלות איפה ומתי פעל מרדכי, ומאיפה באה המשפחה.",
+      "goal": "Find and record the catalogue entries for works by Mordechai Hami, Joseph's father: an illustrated hand-written Passover Haggadah (copies reported in the Israel Museum and the Jewish Museum London), 'Megillat Purim al-Masriyin', 'Haggadat Purim' and the printed book 'Leil Shimurim'; and the illustrated Haggadah of 1929 by Bechor Hami.",
+      "why": "Colophons usually give the scribe's full name, his father's name, the city and the date: evidence for where the family lived and where Joseph may have been born (Q24, Q51, Q59).",
+      "contact": {
+        "name": "National Library of Israel – catalogue, Ktiv manuscripts portal, 'Ask a Librarian'",
+        "url": "https://www.nli.org.il/",
+        "via": "Catalogue search; reference questions through the 'Ask a Librarian' form"
+      },
+      "steps": [
+        "Search the NLI catalogue and Ktiv for מרדכי חמי, מרדכי חאמי, מרדכי המי, Mordechai Hami, Hemi or Chami, and for בכור חמי or בכור חאמי.",
+        "For each item record the call number, title, date, place, the scribe's name as written (with his father's name), the colophon text and the link to the images.",
+        "Ask the reference service (draft below) for colophon transcriptions or scans, and for what is known about where and when Mordechai Hami worked."
+      ],
+      "email": {
+        "lang": "he",
+        "subject": "כתבי היד של מרדכי חאמי (חמי): קולופונים ופרטים על הסופר",
+        "body": "שלום רב,\n\nאנו חוקרים את תולדות משפחתנו. מרדכי חאמי (חמי, המי), בן פליקס (או יצחק), היה מעתיק ומאייר של ספרים עבריים, וכתבי יד שלו שמורים בספרייה הלאומית ובמוזיאון ישראל, ובהם הגדה של פסח מאוירת, \"מגילת פורים אל-מצריין\", \"הגדת פורים\" והספר המודפס \"ליל שימורים\".\n\nנודה לכם אם תוכלו להפנות אותנו לרשומות הקטלוג (מספרי מדף), לתעתיק או לסריקה של הקולופונים, ולכל מידע על מקום פעילותו ועל תקופתה. מעניין אותנו גם קשר אפשרי לבכור חאמי, שכתב ואייר הגדה ב-1929.\n\nבתודה,\n[שם]"
+      },
+      "done": "The catalogue records are listed with call numbers, and the question is sent.",
+      "questions": [
+        "Q59",
+        "Q24"
+      ],
+      "people": [
+        "P53",
+        "P59",
+        "P4"
+      ],
+      "sources": [
+        "S21"
+      ]
+    },
+    {
+      "id": "A8",
+      "priority": 2,
+      "kind": "web+email",
+      "status": "open",
+      "title": "Holon cemetery: plot and burial record of Joseph Hemi (died 7.2.1969)",
+      "title_he": "בית העלמין חולון: מיקום הקבר ורשומת הקבורה של יוסף המי",
+      "summary_he": "חיפוש באתר חברה קדישא תל אביב לפי השם ותאריך הפטירה (י\"ט בשבט תשכ\"ט). אם אין תוצאה, שולחים מייל.",
+      "goal": "Plot (block, area, row, plot) and burial record of Yosef Hemi, son of R. Mordechai, died 19 Shevat 5729 (7 February 1969), aged 81, buried in Holon cemetery (S15).",
+      "why": "Closes Q49. The burial record may add his last address, country of birth or the informant's name.",
+      "contact": {
+        "name": "Chevra Kadisha Tel Aviv-Yafo (operates Holon cemetery)",
+        "url": "https://www.kadisha.biz/",
+        "via": "Online deceased locator ('איתור נפטרים'); contact details on the site"
+      },
+      "steps": [
+        "Search the locator for המי יוסף and חמי יוסף, and by the date of death, 7.2.1969.",
+        "If he is not found, send the email below."
+      ],
+      "email": {
+        "lang": "he",
+        "subject": "בקשת מידע על קבורה: יוסף המי, בית העלמין חולון, 1969",
+        "body": "שלום רב,\n\nאנו עורכים מחקר על תולדות המשפחה ומבקשים מידע על קברו של יוסף המי (חמי), בן ר' מרדכי, שנפטר בי\"ט בשבט תשכ\"ט (7.2.1969) בגיל 81 ונקבר בבית העלמין בחולון.\n\nנודה לכם אם תוכלו למסור את מיקום הקבר (גוש, אזור, שורה ומספר) ואת תאריך הקבורה, ואם נרשמו, גם את כתובתו האחרונה, את ארץ הלידה ואת שם המודיע.\n\nבתודה,\n[שם]"
+      },
+      "done": "The plot is recorded, or the email is sent and the reply logged.",
+      "questions": [
+        "Q49"
+      ],
+      "people": [
+        "P4"
+      ],
+      "sources": [
+        "S15"
+      ]
+    },
+    {
+      "id": "A9",
+      "priority": 2,
+      "kind": "email",
+      "status": "open",
+      "title": "Central Zionist Archives: family-research request (Hemy and Shapira)",
+      "title_he": "הארכיון הציוני: בקשת חיפוש משפחתי (המי ושפירא)",
+      "summary_he": "לברר אם הכרטיסים מרומא (1951) באים מהארכיון, ולבקש תיקים של יוסף, קלמן, ברנרד, ישראל וסעדיה. חיפוש מלא עולה 200 ש\"ח, ולכן צריך אישור; מייל ראשון עם שאלה הוא בחינם.",
+      "goal": "Ask the CZA Family Research unit whether it holds Jewish Agency and immigration records on the family, starting with a free preliminary question before the paid request form.",
+      "why": "Could explain the Rome cards (Q29), show how and when Joseph came (Q25), and document the Shapira family's emigration from Egypt (Q5, Q40).",
+      "contact": {
+        "name": "Central Zionist Archives – Family Research",
+        "email": "familyresearch@wzo.org.il",
+        "url": "https://www.zionistarchives.org.il/en/archives-services/family-research",
+        "via": "Email; request forms (Individual / Family) on the same page; processing fee NIS 200."
+      },
+      "steps": [
+        "Send the preliminary email below (English).",
+        "If they hold relevant material, tell the owner about the NIS 200 fee and, with approval, fill in the Family form."
+      ],
+      "email": {
+        "lang": "en",
+        "subject": "Family research inquiry – HEMY family (Egypt–Italy–Israel, 1949–1951) and SHAPIRA family (Egypt, 1957)",
+        "body": "Dear Family Research team,\n\nWe are researching the Hemy (Hemi) family from Alexandria and Cairo and would like to know whether the CZA holds records on them before we submit the request form.\n\n1. We have copies of two Hebrew registration cards from Rome, March 1951: Ro-0717 (Semha Hemy, born 1894) and Ro-0718 (Sarina Hemy, born 15.11.1930). Do they belong to a CZA record group (for example the Jewish Agency office in Italy)? If so, are the complete files available, and is there a card for Joseph Hemy (born 3.2.1888), Semha's husband?\n2. Clement Hemy, born 23.8.1926, who arrived on the Abbazia on 30.8.1949 (immigrant certificate 47161).\n3. Bernard Shapira, born 1894 (parents Isidore and Sarah-Leah), who came from Egypt by plane on 13.1.1957, and his sons Israel (Isidore) Shapira, born in Cairo on 10.2.1931, and Saadia (Felix) Shapira, born in 1933.\n\nThank you,\n[Name]"
+      },
+      "approval": "The NIS 200 fee for a full search.",
+      "done": "The preliminary email is sent and the reply logged.",
+      "questions": [
+        "Q29",
+        "Q25",
+        "Q40",
+        "Q5"
+      ],
+      "people": [
+        "P4",
+        "P5",
+        "P3",
+        "P6",
+        "P17",
+        "P2",
+        "P16"
+      ],
+      "sources": [
+        "S5",
+        "S6",
+        "S3",
+        "S10"
+      ]
+    },
+    {
+      "id": "A10",
+      "priority": 2,
+      "kind": "web",
+      "status": "open",
+      "title": "Israel State Archives catalogue: files on the Hemy and Shapira families",
+      "title_he": "קטלוג ארכיון המדינה: תיקים על משפחות המי ושפירא",
+      "summary_he": "תיקי עלייה, דרכונים ואזרחות מתקופת המנדט, ותיקי שינוי שם. הקטלוג חוסם גישה אוטומטית מהמחשב שלנו.",
+      "goal": "Search the Israel State Archives catalogue for files naming the family, and order scanning of the relevant ones.",
+      "why": "Could show when Joseph came (Q25), Mandate-era papers if Joseph was born in Haifa or Simha lived in Tiberias (Q24, Q54), and the Shapira family's arrival (Q5, Q39).",
+      "contact": {
+        "name": "Israel State Archives",
+        "url": "https://catalog.archives.gov.il/",
+        "via": "Catalogue search; scanning requests through the site"
+      },
+      "steps": [
+        "Search המי, חמי, חאמי, Hemy, Hemi and Hami (with יוסף/Joseph/Giuseppe, שמחה/Semha/Allegra, Clement), and שפירא, Shapira or Chapira with Isidore/Israel, Felix/Saadia or Bernard.",
+        "Look especially for Mandate-period citizenship and passport files (including applications by people born in Palestine and living in Egypt), immigration files and name-change files.",
+        "List file numbers and titles, and request scanning of undigitized files that fit. Clement Hemy's passport and immigration file is already known (S4)."
+      ],
+      "approval": "Creating an account in the owner's name, if the site requires one.",
+      "done": "The results are listed (including 'nothing found') and scanning is requested where relevant.",
+      "questions": [
+        "Q39",
+        "Q25",
+        "Q24",
+        "Q5"
+      ],
+      "people": [
+        "P4",
+        "P5",
+        "P2",
+        "P16",
+        "P17"
+      ],
+      "sources": [
+        "S4"
+      ]
+    },
+    {
+      "id": "A11",
+      "priority": 2,
+      "kind": "web+email",
+      "status": "open",
+      "title": "Alliance Israélite Universelle archives: Tiberias school records and reports, 1895–1910",
+      "title_he": "ארכיון כל ישראל חברים (אליאנס) בפריז: בית הספר בטבריה, 1895–1910",
+      "summary_he": "רשימות תלמידים ומכתבים של מנהלי בית הספר בטבריה (וגם בקזבלנקה), שאולי דיווחו על הרצח ועל הבת שהתייתמה.",
+      "goal": "Find out whether AIU pupil registers or school directors' letters from Tiberias (and Casablanca) for about 1895–1910 survive and mention Simha (Allegra) Elazra/Lazra (born about 1894), her parents Yaakov and Hanna, or their murder.",
+      "why": "AIU school directors reported local events to Paris; a letter or a register could settle Simha's origin (Q30, Q53).",
+      "contact": {
+        "name": "Alliance Israélite Universelle – library and archives (Paris)",
+        "url": "https://www.aiu.org/",
+        "via": "Digital library: https://www.bibliotheque-numerique-aiu.org/ ; contact address on aiu.org"
+      },
+      "steps": [
+        "Search the AIU digital library for 'Tibériade' with 'assassinat' or 'assassinés' (1895–1910), and for Elazra, Lazra, Lazrah, Hemy, Hémy and Mordoh. The Revue Israélite d'Égypte for 1912–1913 was already searched (only S16 was found).",
+        "Email the AIU library and archives (draft below)."
+      ],
+      "email": {
+        "lang": "fr",
+        "subject": "Recherche généalogique – Tibériade, vers 1895–1910 : Yaakov et Hanna, assassinés, et leur fille Simha (Allegra) Elazra",
+        "body": "Madame, Monsieur,\n\nNous recherchons l'origine de notre arrière-grand-mère, Simha (Allegra) ELAZRA ou LAZRA, née vers 1894 (à Casablanca selon un document de 1951 ; à Tibériade ou à Safed selon la famille), fille de Yaakov et de Hanna. Selon la tradition familiale, ses parents ont été assassinés à Tibériade et elle a été envoyée enfant en Égypte, où elle a épousé Joseph Hemy vers 1911.\n\nLes archives de l'Alliance conservent-elles, pour Tibériade (et éventuellement Casablanca), des registres d'élèves ou la correspondance des directeurs d'école des années 1895–1910 qui pourraient mentionner ce meurtre ou cette famille ? Pourriez-vous nous indiquer les fonds à consulter et les conditions de consultation ou de reproduction ?\n\nAvec nos remerciements,\n[Nom]"
+      },
+      "done": "The digital library is searched, the email sent and the reply logged.",
+      "questions": [
+        "Q30",
+        "Q53",
+        "Q50"
+      ],
+      "people": [
+        "P5",
+        "P19",
+        "P20"
+      ],
+      "sources": [
+        "S16"
+      ]
+    },
+    {
+      "id": "A12",
+      "priority": 2,
+      "kind": "email",
+      "status": "open",
+      "title": "Livorno: the 1881 Beirut and 1887 Cairo marriage records, and the Hami family in Italian records",
+      "title_he": "ליבורנו: רישומי הנישואין מביירות (1881) ומקהיר (1887), ומשפחת חאמי ברישומים האיטלקיים",
+      "summary_he": "לבקש מהגנאלוג בליבורנו (הפרטים שלו בקבוצה המשפחתית ולא באתר) ומהארכיון של הקהילה היהודית בליבורנו את המסמכים, ולשאול על לידת יוסף ב-1888 ועל הנתינות האיטלקית.",
+      "goal": "(a) With the owner's approval, ask the Livorno genealogist who found the 1881 Beirut marriage of Clara Hami and Joseph Breit (parents Mordechai Hami and Sara Mizrahi; Mordechai son of Felix) and the 1887 Cairo marriage of Rachel Hami (parents Rahamim Hami and Rachel 'הוהב', spelling uncertain) for copies, exact archival references, and whether Joseph's birth (3.2.1888) or other Hami records appear in the same series. (b) Ask the historical archive of the Jewish Community of Livorno whether it holds records of the Hami family, Italian-protected Jews in Beirut, Cairo, Alexandria or Haifa.",
+      "why": "These records reach two generations back (Mordechai and Felix) and may explain the family's Italian nationality and Joseph's birthplace (Q24, Q51, Q59).",
+      "contact": {
+        "name": "Archivio storico della Comunità ebraica di Livorno; the Livorno genealogist",
+        "via": "Find the community archive's official contact online. The genealogist's contact is in the family chat, not on this site: ask the owner."
+      },
+      "steps": [
+        "Ask the owner for the genealogist's contact and for approval to write.",
+        "Write to the genealogist (adapt the draft) and to the community archive (draft below, Italian)."
+      ],
+      "email": {
+        "lang": "it",
+        "subject": "Ricerca genealogica – famiglia HAMI / HEMY (Beirut, Cairo, Alessandria, 1860–1930)",
+        "body": "Gentili Signori,\n\nstiamo ricostruendo la storia della famiglia HAMI (anche Hemy o Hemi; Giuseppe Hemy in italiano), ebrei di nazionalità italiana vissuti a Beirut, al Cairo e ad Alessandria d'Egitto. Sono già noti due atti: il matrimonio di Clara Hami con Joseph Breit (Beirut, 1881; genitori Mordechai Hami e Sara Mizrahi) e quello di Rachel Hami (Cairo, 1887; genitori Rahamim Hami e Rachel).\n\nIl vostro archivio conserva altri documenti sulla famiglia, in particolare sulla nascita di Giuseppe (Joseph) Hami/Hemy, nato il 3 febbraio 1888 (forse a Haifa), figlio di Mordechai e di Sara Mizrahi, e sulla sua cittadinanza italiana?\n\nSaremmo grati di conoscere le modalità ed eventuali costi della ricerca.\n\nDistinti saluti,\n[Nome]"
+      },
+      "approval": "Contacting the genealogist (a private person); any fee.",
+      "done": "Both messages are sent and the replies logged.",
+      "questions": [
+        "Q59",
+        "Q24",
+        "Q51"
+      ],
+      "people": [
+        "P60",
+        "P53",
+        "P58",
+        "P59",
+        "P4"
+      ],
+      "sources": [
+        "S21"
+      ]
+    },
+    {
+      "id": "A13",
+      "priority": 2,
+      "kind": "web",
+      "status": "open",
+      "title": "Trace the siblings who left Egypt: the US in 1949, and elsewhere",
+      "title_he": "לאתר את האחים שעזבו את מצרים: ארצות הברית ב-1949, ומקומות אחרים",
+      "summary_he": "מפקד האוכלוסין האמריקאי של 1950, רשימות נוסעים, מאגר הפטירות האמריקאי ומודעות אבל, עבור ז'קיטו, מארק, פליקס ואליו. גם מאגר הפטירות הצרפתי ומאגר השמות של הג'וינט.",
+      "goal": "Two of Sharina's brothers reportedly went to the US in 1949 (Q58); where the others went is not known (Q45). Siblings: Jacquitto (born 3.5.1913), Marc (8.12.1914), Felix (11.2.1920), Elio (23.2.1922); also Lola Swery (14.8.1929) and her husband Jacques Swery (23.10.1919).",
+      "why": "Finds the branches abroad and cousins who may hold papers and photos.",
+      "steps": [
+        "1950 US Census (free name search on the US National Archives' 1950 census website): Hemy, Hemi, Hami, Hemmy; men born in Egypt about 1913–1922.",
+        "New York passenger lists for 1949 and US naturalization indexes (FamilySearch; ask the owner before creating an account); the Social Security Death Index (surname plus the birth dates above); obituaries (legacy.com, newspapers); Find a Grave.",
+        "France: the French death index (deces.matchid.io) for Hemy or Hemi born in Egypt 1913–1929, and for Swery, Souery and Rousso (Annette is already found, S18).",
+        "JDC Archives Names Index (archives.jdc.org): Hemy, Hemi, Hami, Swery, Souery in emigration and relief lists of the 1940s–1950s (only Lazra and Simha Hemi were searched there so far)."
+      ],
+      "approval": "Creating accounts in the owner's name.",
+      "done": "Each sibling's later whereabouts are found, or the searches are logged.",
+      "questions": [
+        "Q58",
+        "Q45"
+      ],
+      "people": [
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P12",
+        "P21"
+      ],
+      "sources": []
+    },
+    {
+      "id": "A14",
+      "priority": 2,
+      "kind": "web",
+      "status": "open",
+      "title": "Check whether Henry Rousso (born 23.11.1954) is the French historian Henry Rousso",
+      "title_he": "לבדוק אם אנרי רוסו (נולד 23.11.1954) הוא ההיסטוריון הצרפתי אנרי רוסו",
+      "summary_he": "ההיסטוריון אנרי רוסו נולד בקהיר באותו תאריך, והוריו גורשו ממצרים ב-1957. אם זה הוא, הוא כנראה בנם של אנט ואלבר רוסו. זו השערה בלבד, ולא פונים אליו בלי אישור.",
+      "goal": "The French historian Henry Rousso was born in Cairo on 23 November 1954 to Jewish parents born in Egypt, who were expelled in 1957; his father lost his Egyptian nationality (French Wikipedia, citing an interview in Libération, April 2016). The family list has a Henry Rousso born on the same day, possibly a son of Annette (née Hemy) and Albert Rousso, who lost his Egyptian citizenship and settled in France (Q43).",
+      "why": "Would confirm Annette's children (Q43) and the family's route from Egypt to France.",
+      "steps": [
+        "Read the Libération interview (April 2016) and other interviews or biographies for his parents' names (Albert? Annette née Hemy?), a sister Martine (born 1963) and the family's route (Egypt, possibly Italy, then France; 1957–1961).",
+        "Report what fits and what conflicts, with citations."
+      ],
+      "approval": "Any contact with him or his family.",
+      "done": "The evidence for and against is reported.",
+      "questions": [
+        "Q43",
+        "Q52"
+      ],
+      "people": [
+        "P35",
+        "P36",
+        "P11",
+        "P22"
+      ],
+      "sources": [
+        "S18"
+      ]
+    },
+    {
+      "id": "A15",
+      "priority": 2,
+      "kind": "email",
+      "status": "open",
+      "title": "Cairo records: ask the Historical Society of Jews from Egypt (HSJE)",
+      "title_he": "רישומים מקהיר: פנייה לאגודה ההיסטורית של יהודי מצרים (HSJE)",
+      "summary_he": "עזר חאמי (חלפן כספים בקהיר) ומשפחתו, נישואי רחל חאמי ב-1887, ומשפחת שפירא בקהיר (ברנרד, ישראל, סעדיה).",
+      "goal": "Ask HSJE how to search the Cairo Jewish community's registers and the Bassatine cemetery records for the Hami/Hemy and Shapira families, or whom to ask.",
+      "why": "Israel and Saadia Shapira were born in Cairo, and Azar Hami's branch lived there; their records would name parents and grandparents (Q5, Q40, Q57, Q36).",
+      "contact": {
+        "name": "Historical Society of Jews from Egypt (HSJE)",
+        "email": "info@hsje.org",
+        "url": "https://www.hsje.org/",
+        "via": "Email address published on hsje.org"
+      },
+      "steps": [
+        "Send the draft below (English).",
+        "Follow any referral (the Cairo community, Bassatine cemetery projects, the Drop of Milk foundation) with a similar short email."
+      ],
+      "email": {
+        "lang": "en",
+        "subject": "Genealogy inquiry – HAMI/HEMY and SHAPIRA families, Cairo (1880s–1950s)",
+        "body": "Dear HSJE team,\n\nWe are researching two Cairo Jewish families and would be grateful for any guidance on community registers, Bassatine cemetery records, or people who may remember them:\n\n1. HAMI / HEMY: Azar (Elazar) Hami, a money changer and land dealer in Cairo, his wife Masouda (died 1975) and their children; the marriage of Rachel Hami in Cairo in 1887; and Marc Hemy and Felix Hemy, listed in Cairo in the 1941 Egyptian Directory. Azar's brother Joseph Hemy (1888–1969) lived in Alexandria and Cairo; their father, Mordechai Hami, was a copyist and illustrator of Hebrew manuscripts.\n2. SHAPIRA (Chapira): Bernard Shapira (born 1894; parents Isidore and Sarah-Leah), his wife Sharina, and their sons Isidore (Israel), born in Cairo on 10 February 1931, and Felix (Saadia), born in 1933.\n\nIs there a way to search the Cairo community's birth and marriage registers, or a person or association you would recommend?\n\nThank you,\n[Name]"
+      },
+      "done": "The email is sent and the reply logged.",
+      "questions": [
+        "Q5",
+        "Q40",
+        "Q57",
+        "Q36"
+      ],
+      "people": [
+        "P62",
+        "P63",
+        "P17",
+        "P18",
+        "P2",
+        "P16",
+        "P8",
+        "P9"
+      ],
+      "sources": [
+        "S8",
+        "S10"
+      ]
+    },
+    {
+      "id": "A16",
+      "priority": 2,
+      "kind": "web",
+      "status": "open",
+      "title": "French-language press of Egypt, 1910s–1950s: Hemy family notices",
+      "title_he": "העיתונות בצרפתית במצרים, שנות ה-10 עד שנות ה-50: מודעות על משפחת המי",
+      "summary_he": "מודעות לידה, נישואין ופטירה, וגם בדיקה אם פליקס המי מה-Egyptian Gazette הוא בנו של יוסף. גאליקה וארכיון העיתונות של הספרייה הלאומית חסומים מהמחשב שלנו.",
+      "goal": "Search digitized French-language Jewish and general papers of Egypt for notices about the family: births, marriages (the children married about 1935–1955), deaths and bar mitzvahs.",
+      "why": "Notices name parents, spouses and addresses; they could date the events of 1912 (Q50, Q55) and identify the Felix Hemy of 1941 (Q36).",
+      "steps": [
+        "Search for Hemy, Hémy, Hemi, Hami, Mordoh (with Joseph), Elazra/Lazra, Rousso, Swery/Souery and Shapira/Chapira in the National Library of Israel's Historical Jewish Press (L'Aurore, La Tribune Juive, Israël), in Gallica (French-language papers of Egypt, where digitized) and in the AIU digital library (Revue Israélite d'Égypte after 1913).",
+        "The Egyptian Gazette: Felix Hemy was its financial editor in 1941. Find his bylines or mentions to tell whether he is Joseph's son (then 21) or an older relative.",
+        "Save page images with full citations."
+      ],
+      "done": "Notices are found and cited, or the searches are logged.",
+      "questions": [
+        "Q38",
+        "Q36",
+        "Q50",
+        "Q55"
+      ],
+      "people": [
+        "P4",
+        "P5",
+        "P8",
+        "P9",
+        "P55"
+      ],
+      "sources": [
+        "S8",
+        "S16"
+      ]
+    },
+    {
+      "id": "A17",
+      "priority": 3,
+      "kind": "email",
+      "status": "open",
+      "title": "Israel Museum and Jewish Museum London: the Haggadah by Mordechai Hami",
+      "title_he": "מוזיאון ישראל והמוזיאון היהודי בלונדון: ההגדה של מרדכי חאמי",
+      "summary_he": "לבקש את פרטי הקטלוג (תאריך ומקום), תעתיק של הקולופון, מקור הפריט ותמונה לשימוש משפחתי.",
+      "goal": "Get each museum's catalogue record for its copy of the illustrated Haggadah by Mordechai Hami: object number, date, place, colophon or inscriptions, provenance, and a reference image.",
+      "why": "Dates and places Mordechai's work (Q59); the provenance may lead to relatives who owned it.",
+      "contact": {
+        "name": "Israel Museum, Jerusalem; Jewish Museum London",
+        "url": "https://www.imj.org.il/",
+        "via": "Search each museum's online collection first; then use the collections or curatorial inquiry address on the official sites (imj.org.il; jewishmuseum.org.uk)."
+      },
+      "steps": [
+        "Look for the objects in the online collections (Hami, Hemi, Haggadah, Egypt).",
+        "Send the draft below to each museum."
+      ],
+      "email": {
+        "lang": "en",
+        "subject": "Inquiry about an illustrated Haggadah by Mordechai Hami",
+        "body": "Dear Sir or Madam,\n\nWe are researching the life of Mordechai Hami, a copyist and illustrator of Hebrew manuscripts, probably active in Egypt in the late nineteenth century, who was our great-great-grandfather. We understand that your collection holds an illustrated hand-written Passover Haggadah by him.\n\nCould you share the catalogue record (object number, date, place), any transcription of its colophon or inscriptions, its provenance and, if possible, a reference image for private family research?\n\nThank you,\n[Name]"
+      },
+      "done": "Both museums are contacted and the replies logged.",
+      "questions": [
+        "Q59"
+      ],
+      "people": [
+        "P53"
+      ],
+      "sources": [
+        "S21"
+      ]
+    },
+    {
+      "id": "A18",
+      "priority": 3,
+      "kind": "web",
+      "status": "open",
+      "title": "Antenati: Italian civil records of the Hami/Hemy family",
+      "title_he": "אנטנטי: רישומים אזרחיים איטלקיים של משפחת חאמי/המי",
+      "summary_he": "אם המשפחה הייתה נתינה איטלקית, ייתכן שלידות ונישואין שנרשמו בקונסוליות של איטליה הועתקו לרישומים בליבורנו. האתר חסום מהמחשב שלנו.",
+      "goal": "Check the Italian state archives portal for civil records of the family, especially Livorno registers that may include acts registered at Italian consulates abroad (Beirut, Cairo, Alexandria), 1881–1930.",
+      "why": "Could document Joseph's birth (1888), his parents and the family's Italian nationality (Q24, Q51).",
+      "contact": {
+        "name": "Portale Antenati (Italian state archives)",
+        "url": "https://antenati.cultura.gov.it/",
+        "via": "Name search ('Cerca i nomi') and browsable registers"
+      },
+      "steps": [
+        "Name search for Hami, Hemy, Hemi, Chami and Kami, and for Giuseppe with Mordechai or Mordocai.",
+        "If the Livorno civil registers for 1888 are online, check the annual birth index and the registers of acts recorded abroad (parte II, serie B) for Giuseppe Hami/Hemy, born 3.2.1888, father Mordechai; also the Hami marriages of 1881 (Beirut) and 1887 (Cairo)."
+      ],
+      "done": "Records are found, or the searches are logged.",
+      "questions": [
+        "Q24",
+        "Q51"
+      ],
+      "people": [
+        "P4",
+        "P53"
+      ],
+      "sources": []
+    },
+    {
+      "id": "A19",
+      "priority": 3,
+      "kind": "email",
+      "status": "open",
+      "title": "Kibbutz Ein Gev archive: Clement (Clem) Hemi",
+      "title_he": "ארכיון קיבוץ עין גב: קלמן (קלם) המי",
+      "summary_he": "קלמן עבד בסלילת הכביש לעין גב ובדיג בקיבוץ. לשאול את ארכיון הקיבוץ אם יש עליו רישומים או תמונות.",
+      "goal": "Ask the Ein Gev archive for records or photos of Clement (Clem) Hemi, born in Egypt in 1926, who came to Israel in August 1949, worked on the road to Ein Gev and in the kibbutz fishery, and served in combat engineering.",
+      "why": "Fills in Clement's life in Israel; documents and photos of this branch are rare.",
+      "contact": {
+        "name": "Kibbutz Ein Gev archive",
+        "via": "Find the archive's contact on the kibbutz website, or through Yad Tabenkin (the archive of the kibbutz movement)."
+      },
+      "steps": [
+        "Find the archive's contact.",
+        "Send the draft below (Hebrew)."
+      ],
+      "email": {
+        "lang": "he",
+        "subject": "מידע על קלמן (קלם) המי, עין גב, שנות ה-50",
+        "body": "שלום רב,\n\nאנו חוקרים את תולדות משפחתנו. קלמן (קלם) המי, יליד מצרים (1926), עלה ארצה באוגוסט 1949, עבד בסלילת הכביש לעין גב ובדיג בקיבוץ ושירת בהנדסה קרבית. אשתו הייתה סילביה.\n\nהאם יש בארכיון הקיבוץ רישומים, תמונות או אזכורים שלו, למשל ברשימות חברים או עובדים או בעלוני הקיבוץ? נשמח לכל מידע.\n\nבתודה,\n[שם]"
+      },
+      "done": "The email is sent and the reply logged.",
+      "questions": [],
+      "people": [
+        "P6",
+        "P23"
+      ],
+      "sources": [
+        "S3",
+        "S4"
+      ]
+    },
+    {
+      "id": "A20",
+      "priority": 3,
+      "kind": "web",
+      "status": "open",
+      "title": "Date the Josephine Baker gala-dress story",
+      "title_he": "לתארך את הסיפור על שמלת הנשף של ז'וזפין בייקר",
+      "summary_he": "מתי הופיעה ז'וזפין בייקר באלכסנדריה ובקהיר, ואילו בתי אופנה עבדו בשבילה שם.",
+      "goal": "Find when Josephine Baker performed in Egypt (Alexandria, Cairo) and which local couture houses or dressmakers worked for her, to date the family story that Simha sewed a pearl-and-sequin gala dress for her (story T11).",
+      "why": "Gives a date and perhaps a workplace for Simha's work as a seamstress.",
+      "steps": [
+        "Check biographies and the press of Egypt (The Egyptian Gazette, French-language dailies) for her performances in Egypt and for couture houses named in connection with her.",
+        "Report dates and names with citations."
+      ],
+      "done": "The dates of her visits are found.",
+      "questions": [],
+      "people": [
+        "P5"
+      ],
+      "sources": [
+        "S21"
+      ]
+    },
+    {
+      "id": "A21",
+      "priority": 3,
+      "kind": "web",
+      "status": "open",
+      "title": "Online family trees and record sites (MyHeritage, Geni, Ancestry, FamilySearch)",
+      "title_he": "עצים משפחתיים ומאגרי רשומות ברשת (MyHeritage, Geni, Ancestry, FamilySearch)",
+      "summary_he": "עצים קיימים של קרובים יכולים לחסוך הרבה עבודה. מדווחים על מנהלי העצים, אבל לא פונים אליהם בלי אישור.",
+      "goal": "Find existing trees and indexed records for: Hemy/Hemi/Hami/Chami (Alexandria, Cairo, Beirut, Haifa); Mordechai Hami and Sara Mizrahi; Clara Hami and Joseph Breit; Albert and Annette Rousso; Jacques and Lola Swery; Joseph and Fortuna Aburabia; Bernard and Sharina Shapira (Cairo); Simha Elazra/Lazra.",
+      "why": "Relatives may already have documents, photos or traditions (Q41, Q44, Q46, Q57, Q58).",
+      "steps": [
+        "Search each site with all spellings; note matching trees, their managers and their sources.",
+        "Copy only facts that have sources; mark the rest as family or guess."
+      ],
+      "approval": "Messaging tree managers or relatives.",
+      "done": "Matching trees and their managers are listed.",
+      "questions": [
+        "Q41",
+        "Q44",
+        "Q46",
+        "Q57",
+        "Q58"
+      ],
+      "people": [
+        "P4",
+        "P53",
+        "P60",
+        "P11",
+        "P12",
+        "P56",
+        "P17"
+      ],
+      "sources": []
+    },
+    {
+      "id": "A22",
+      "priority": 3,
+      "kind": "web",
+      "status": "open",
+      "title": "Beirut: Clara Hami and Joseph Breit (married 1881)",
+      "title_he": "ביירות: קלרה חאמי ויוסף בריט (נישאו ב-1881)",
+      "summary_he": "לחפש את משפחת בריט בביירות ובמצרים ואת הצאצאים של קלרה. רישומים שלהם עשויים לגלות מאיפה בא מרדכי.",
+      "goal": "Trace Clara Hami (born 1864, daughter of Mordechai Hami and Sara Mizrahi), her husband Joseph Breit (married in Beirut, 1881) and their descendants: Beirut Jewish cemetery lists, Lebanese Jewish community resources, and later records in Egypt or Palestine. Spellings: Breit, Brait, Bright, בריט.",
+      "why": "Clara's records may name Mordechai's origin and the family's moves between Beirut, Egypt and Haifa (Q24, Q59).",
+      "steps": [
+        "Search Lebanese Jewish genealogy resources and cemetery lists, and Egyptian and Israeli records, for Breit with Hami or Clara.",
+        "Report findings with citations."
+      ],
+      "done": "Findings, or empty searches, are logged.",
+      "questions": [
+        "Q59",
+        "Q24"
+      ],
+      "people": [
+        "P60",
+        "P53",
+        "P58"
+      ],
+      "sources": []
+    }
   ]
 };
