@@ -6311,8 +6311,8 @@ window.FAMILY = {
     "updated": "2026-12-28",
     "title": "Research tasks for AI agents",
     "title_he": "משימות מחקר לסוכן AI",
-    "intro_he": "משימות מחקר מוגדרות לסוכן AI עם גישה לדואר אלקטרוני ולאינטרנט: למי לכתוב ומה לבקש, איפה לחפש, מה דורש אישור, ואיך לדווח על התוצאות. הפירוט כתוב באנגלית, והמיילים מנוסחים בשפת הנמען. אותו תוכן נמצא גם כקובץ טקסט פשוט, agent-tasks.md.",
-    "intro": "Concrete research tasks for an AI agent with email and web access, working for the site owner: whom to write to and what to ask, where to search, what needs the owner's approval, and how to report results. Everything here is also available as plain text in agent-tasks.md, and all data is in data.js (window.FAMILY, JSON).",
+    "intro_he": "משימות מחקר מוגדרות לסוכן AI עם גישה לדואר אלקטרוני ולאינטרנט: למי לכתוב ומה לבקש, איפה לחפש, מה דורש אישור, ואיך לדווח על התוצאות. הפירוט כתוב באנגלית, והמיילים מנוסחים בשפת הנמען. אותו תוכן נמצא גם כדף סטטי, agent-tasks.html, וכקובץ טקסט, agent-tasks.md.",
+    "intro": "Concrete research tasks for an AI agent with email and web access, working for the site owner: whom to write to and what to ask, where to search, what needs the owner's approval, and how to report results. Everything here is also available without JavaScript, as a web page (agent-tasks.html) and as plain text (agent-tasks.md); all data is in data.js (window.FAMILY, JSON).",
     "owner": "The site owner is a great-grandchild of Joseph and Simha (Allegra) Hemy, through their daughter Sharina ('Nina') Shapira née Hemy, born in Alexandria in 1930 and living. As Joseph and Simha's daughter, Sharina is the first-degree relative for their records.",
     "start": [
       "Read the rules and the family summary below; details and sources for every person are in data.js.",
@@ -6335,7 +6335,7 @@ window.FAMILY = {
     "family": [
       "Joseph Hemi (Hemy, Hami; Italian Giuseppe), 3.2.1888 – 7.2.1969, buried in Holon. Son of Mordechai Hami, a copyist and illustrator of Hebrew books, and Sara née Mizrahi; Mordechai was the son of Felix (or Yitzhak) Hami. Probably an Italian national, possibly born in Haifa (unconfirmed). Siblings reported: Clara (born 1864; married Joseph Breit, Beirut 1881), Rahamim (born 1884), Azar/Elazar (money changer in Cairo; wife Masouda), Victoria, Rachma and Machtua. Flor and Esther were either his sisters or Azar's daughters (Q57).",
       "His wife Simha (Allegra) née Elazra/Lazra, born about 1894, died 12.10.1980, buried in Herzliya. Daughter of Yaakov and Hanna, who according to the family were murdered in Tiberias; she was sent to Egypt as a child and worked there as a seamstress. Her birthplace was recorded as Casablanca in 1951; the family says Tiberias or Safed (Q30, Q53).",
-      "Their children, born in Egypt: a first daughter (1912, died within days), Jacquitto (1913), Marc (1914), Felix (1920), Elio (1922), Annette (1924; married Albert Rousso; France from 1961), Clement (1926; Israel 1949), Lola (1929; married Jacques Swery) and Sharina 'Nina' (1930; Israel 1951; living).",
+      "Their children, born in Egypt: a first daughter (1912, died within days), Jacquitto (1913), Marc (1914; in Israel by 1969, S24), Felix (1920), Elio (1922), Annette (1924; married Albert Rousso; France from 1961), Clement (1926; Israel 1949), Lola (1929; married Jacques Swery) and Sharina 'Nina' (1930; Israel 1951; living).",
       "Sharina married Israel (Isidore) Shapira, born in Cairo on 10.2.1931, died about 2011, buried in the old Herzliya cemetery. His parents were Bernard and Sharina Shapira; Bernard is probably the Bernard Shapira, born 1894, son of Isidore and Sarah-Leah, who came from Egypt by plane on 13.1.1957 (Q40)."
     ],
     "spellings": [
@@ -6504,10 +6504,11 @@ window.FAMILY = {
       "contact": {
         "name": "Herzliya burial society (חברה קדישא הרצליה)",
         "url": "https://www.kadisha-herzeliya.co.il/",
-        "via": "Online deceased locator and contact details on the site; look up the society's current site if this address fails."
+        "via": "The address above did not resolve on 28.12.2026: look up the society's current site, email or phone."
       },
       "steps": [
-        "Search the Herzliya burial society's locator and other grave indexes (BillionGraves 'Herzliya Pinsker Old Cemetery', JewishGen JOWBR cemetery ISR-11394) for שפירא ישראל and for שמחה or אליגרה with המי or חמי.",
+        "Already checked on 28.12.2026 (see the research log): BillionGraves 'Herzliya Pinsker Old Cemetery' has Simha Hemi (record 17407573, no plot) and no Israel Shapira; JOWBR needs a JewishGen login (ask the owner); kadisha-herzeliya.co.il did not resolve.",
+        "Find the Herzliya burial society's current website or contact and search its deceased locator for שפירא ישראל and for שמחה or אליגרה with המי or חמי. The new Herzliya cemetery opened in 2011, so if Israel died that year he may be buried there rather than in the old cemetery: check both.",
         "Save the record or the gravestone photo; note the plot, the dates and the father's name.",
         "If the online search fails, send the email below."
       ],
@@ -6649,8 +6650,8 @@ window.FAMILY = {
         "via": "Online deceased locator ('איתור נפטרים'); contact details on the site"
       },
       "steps": [
-        "Search the locator for המי יוסף and חמי יוסף, and by the date of death, 7.2.1969.",
-        "If he is not found, send the email below."
+        "BillionGraves confirms the grave (record 12436159) but shows no plot; kadisha.biz was under maintenance on 28.12.2026. Try the locator again: המי יוסף, חמי יוסף, and the date of death 7.2.1969.",
+        "If it is still unavailable, or he is not found, send the email below."
       ],
       "email": {
         "lang": "he",
@@ -6719,13 +6720,13 @@ window.FAMILY = {
     },
     {
       "id": "A10",
-      "priority": 2,
+      "priority": 3,
       "kind": "web",
       "status": "open",
       "title": "Israel State Archives catalogue: files on the Hemy and Shapira families",
       "title_he": "קטלוג ארכיון המדינה: תיקים על משפחות המי ושפירא",
-      "summary_he": "תיקי עלייה, דרכונים ואזרחות מתקופת המנדט, ותיקי שינוי שם. הקטלוג חוסם גישה אוטומטית מהמחשב שלנו.",
-      "goal": "Search the Israel State Archives catalogue for files naming the family, and order scanning of the relevant ones.",
+      "summary_he": "חלק מהחיפוש כבר נעשה (בלי תוצאות ליוסף ולמשפחת שפירא). נשאר לחפש בכתיבים חאמי ו-Hami, את שמחה ואת שם הנעורים לזרה/אלעזרא, ותיקי אזרחות מתקופת המנדט.",
+      "goal": "Search the Israel State Archives catalogue for files not yet covered. Already searched on 28.12.2026 with no result: Hemy, המי יוסף, חמי יוסף, and Shapira with Isidore, Felix or Bernard (the only Hemy file is Clement's, S4).",
       "why": "Could show when Joseph came (Q25), Mandate-era papers if Joseph was born in Haifa or Simha lived in Tiberias (Q24, Q54), and the Shapira family's arrival (Q5, Q39).",
       "contact": {
         "name": "Israel State Archives",
@@ -6733,9 +6734,9 @@ window.FAMILY = {
         "via": "Catalogue search; scanning requests through the site"
       },
       "steps": [
-        "Search המי, חמי, חאמי, Hemy, Hemi and Hami (with יוסף/Joseph/Giuseppe, שמחה/Semha/Allegra, Clement), and שפירא, Shapira or Chapira with Isidore/Israel, Felix/Saadia or Bernard.",
-        "Look especially for Mandate-period citizenship and passport files (including applications by people born in Palestine and living in Egypt), immigration files and name-change files.",
-        "List file numbers and titles, and request scanning of undigitized files that fit. Clement Hemy's passport and immigration file is already known (S4)."
+        "Search חאמי, Hami, Chami; שמחה המי, Semha or Allegra Hemy; Lazra, Elazra, לזרה, אלעזרא (Simha's maiden name); שפירא with ישראל, סעדיה or ברנרד in Hebrew.",
+        "Look especially for Mandate-period citizenship and passport files (including applications by people born in Palestine and living in Egypt) and name-change files.",
+        "List file numbers and titles, and request scanning of undigitized files that fit."
       ],
       "approval": "Creating an account in the owner's name, if the site requires one.",
       "done": "The results are listed (including 'nothing found') and scanning is requested where relevant.",
@@ -6956,7 +6957,7 @@ window.FAMILY = {
       "goal": "Search digitized French-language Jewish and general papers of Egypt for notices about the family: births, marriages (the children married about 1935–1955), deaths and bar mitzvahs.",
       "why": "Notices name parents, spouses and addresses; they could date the events of 1912 (Q50, Q55) and identify the Felix Hemy of 1941 (Q36).",
       "steps": [
-        "Search for Hemy, Hémy, Hemi, Hami, Mordoh (with Joseph), Elazra/Lazra, Rousso, Swery/Souery and Shapira/Chapira in the National Library of Israel's Historical Jewish Press (L'Aurore, La Tribune Juive, Israël), in Gallica (French-language papers of Egypt, where digitized) and in the AIU digital library (Revue Israélite d'Égypte after 1913).",
+        "The French-language Jewish papers of Egypt in the National Library of Israel's Historical Jewish Press were searched for Hemy (1910–1959) on 28.12.2026 with nothing relevant. Search them for the other names: Hami, Mordoh (with Joseph), Elazra/Lazra, Rousso, Swery/Souery, Shapira/Chapira; and search Gallica (French-language papers of Egypt, where digitized) and the AIU digital library (Revue Israélite d'Égypte after 1913) for all of them, including Hemy.",
         "The Egyptian Gazette: Felix Hemy was its financial editor in 1941. Find his bylines or mentions to tell whether he is Joseph's son (then 21) or an older relative.",
         "Save page images with full citations."
       ],
@@ -7160,6 +7161,40 @@ window.FAMILY = {
         "P58"
       ],
       "sources": []
+    },
+    {
+      "id": "A23",
+      "priority": 2,
+      "kind": "web",
+      "status": "open",
+      "title": "Marc Hemy in Israel: work at Maariv, death and grave",
+      "title_he": "מארק המי בישראל: עבודה במעריב, פטירה וקבר",
+      "summary_he": "ב-1969 פרסם מעריב מודעת תנחומים למארק על מות אביו יוסף, בחתימת העיתון עצמו, כך שמארק כנראה עבד שם. לחפש מתי עלה, איפה עבד, ומתי ואיפה נפטר ונקבר.",
+      "goal": "Marc Hemy, born 8.12.1914, Joseph's son, was in Israel in February 1969: Maariv published a condolence notice to him and his family on his father's death (S24). The notice is signed by the newspaper itself, which usually means the bereaved worked there; in 1941 he worked at a printing works in Cairo (S8). Find when he came to Israel, where he worked, and when and where he died and is buried.",
+      "why": "He is the first of Sharina's brothers known to have lived in Israel (Q45); his grave would give his Hebrew name and his father's name, and his records may name the siblings abroad (Q58).",
+      "steps": [
+        "Israeli grave indexes (burial-society locators, BillionGraves): מרק, מארק, מרקו or מרדכי with המי or חמי, born about 1914.",
+        "National Library of Israel Historical Jewish Press: מרק המי, מארק המי, מרקו המי in Maariv and other papers, 1950–2000 (staff news, family notices, his own death notice).",
+        "Note his wives Vicky and Fanny and his daughters Andrée and Rosi only as identifiers; do not contact living relatives without the owner's approval."
+      ],
+      "approval": "Contacting living relatives.",
+      "done": "His death and burial are found, or the searches are logged.",
+      "questions": [
+        "Q45",
+        "Q58"
+      ],
+      "people": [
+        "P8",
+        "P4",
+        "P13",
+        "P15",
+        "P24",
+        "P25"
+      ],
+      "sources": [
+        "S24",
+        "S8"
+      ]
     }
   ]
 };

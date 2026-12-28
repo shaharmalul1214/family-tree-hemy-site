@@ -1,10 +1,10 @@
 # Research tasks for AI agents: Hemy (Hemi) and Shapira family tree
 
-Site: https://shaharmalul1214.github.io/family-tree-hemy-site/ (Hebrew and English). The same content is on the site's "Agent tasks" tab: https://shaharmalul1214.github.io/family-tree-hemy-site/#tab=tasks&lang=en
+Site: https://shaharmalul1214.github.io/family-tree-hemy-site/ (Hebrew and English). The same content is on the site's "Agent tasks" tab: https://shaharmalul1214.github.io/family-tree-hemy-site/#tab=tasks&lang=en, and as a static web page: https://shaharmalul1214.github.io/family-tree-hemy-site/agent-tasks.html
 All data: https://shaharmalul1214.github.io/family-tree-hemy-site/data.js (`window.FAMILY = {...}`, JSON: people, relations, places, sources, questions, stories, research log, tasks).
 Updated: 2026-12-28.
 
-Concrete research tasks for an AI agent with email and web access, working for the site owner: whom to write to and what to ask, where to search, what needs the owner's approval, and how to report results. Everything here is also available as plain text in agent-tasks.md, and all data is in data.js (window.FAMILY, JSON).
+Concrete research tasks for an AI agent with email and web access, working for the site owner: whom to write to and what to ask, where to search, what needs the owner's approval, and how to report results. Everything here is also available without JavaScript, as a web page (agent-tasks.html) and as plain text (agent-tasks.md); all data is in data.js (window.FAMILY, JSON).
 
 The site owner is a great-grandchild of Joseph and Simha (Allegra) Hemy, through their daughter Sharina ('Nina') Shapira née Hemy, born in Alexandria in 1930 and living. As Joseph and Simha's daughter, Sharina is the first-degree relative for their records.
 
@@ -32,7 +32,7 @@ The site owner is a great-grandchild of Joseph and Simha (Allegra) Hemy, through
 
 - Joseph Hemi (Hemy, Hami; Italian Giuseppe), 3.2.1888 – 7.2.1969, buried in Holon. Son of Mordechai Hami, a copyist and illustrator of Hebrew books, and Sara née Mizrahi; Mordechai was the son of Felix (or Yitzhak) Hami. Probably an Italian national, possibly born in Haifa (unconfirmed). Siblings reported: Clara (born 1864; married Joseph Breit, Beirut 1881), Rahamim (born 1884), Azar/Elazar (money changer in Cairo; wife Masouda), Victoria, Rachma and Machtua. Flor and Esther were either his sisters or Azar's daughters (Q57).
 - His wife Simha (Allegra) née Elazra/Lazra, born about 1894, died 12.10.1980, buried in Herzliya. Daughter of Yaakov and Hanna, who according to the family were murdered in Tiberias; she was sent to Egypt as a child and worked there as a seamstress. Her birthplace was recorded as Casablanca in 1951; the family says Tiberias or Safed (Q30, Q53).
-- Their children, born in Egypt: a first daughter (1912, died within days), Jacquitto (1913), Marc (1914), Felix (1920), Elio (1922), Annette (1924; married Albert Rousso; France from 1961), Clement (1926; Israel 1949), Lola (1929; married Jacques Swery) and Sharina 'Nina' (1930; Israel 1951; living).
+- Their children, born in Egypt: a first daughter (1912, died within days), Jacquitto (1913), Marc (1914; in Israel by 1969, S24), Felix (1920), Elio (1922), Annette (1924; married Albert Rousso; France from 1961), Clement (1926; Israel 1949), Lola (1929; married Jacques Swery) and Sharina 'Nina' (1930; Israel 1951; living).
 - Sharina married Israel (Isidore) Shapira, born in Cairo on 10.2.1931, died about 2011, buried in the old Herzliya cemetery. His parents were Bernard and Sharina Shapira; Bernard is probably the Bernard Shapira, born 1894, son of Isidore and Sarah-Leah, who came from Egypt by plane on 13.1.1957 (Q40).
 
 ## Spellings to search
@@ -56,7 +56,7 @@ The site owner is a great-grandchild of Joseph and Simha (Allegra) Hemy, through
 | A7 | 1 | Search + email | National Library of Israel: Mordechai Hami's manuscripts and their colophons |
 | A8 | 2 | Search + email | Holon cemetery: plot and burial record of Joseph Hemi (died 7.2.1969) |
 | A9 | 2 | Email | Central Zionist Archives: family-research request (Hemy and Shapira) |
-| A10 | 2 | Web search | Israel State Archives catalogue: files on the Hemy and Shapira families |
+| A10 | 3 | Web search | Israel State Archives catalogue: files on the Hemy and Shapira families |
 | A11 | 2 | Search + email | Alliance Israélite Universelle archives: Tiberias school records and reports, 1895–1910 |
 | A12 | 2 | Email | Livorno: the 1881 Beirut and 1887 Cairo marriage records, and the Hami family in Italian records |
 | A13 | 2 | Web search | Trace the siblings who left Egypt: the US in 1949, and elsewhere |
@@ -69,6 +69,7 @@ The site owner is a great-grandchild of Joseph and Simha (Allegra) Hemy, through
 | A20 | 3 | Web search | Date the Josephine Baker gala-dress story |
 | A21 | 3 | Web search | Online family trees and record sites (MyHeritage, Geni, Ancestry, FamilySearch) |
 | A22 | 3 | Web search | Beirut: Clara Hami and Joseph Breit (married 1881) |
+| A23 | 2 | Web search | Marc Hemy in Israel: work at Maariv, death and grave |
 
 ### Priority 1 (do first)
 
@@ -171,13 +172,14 @@ Related: questions Q33, Q9, Q25, Q30; people P4 (Joseph Hemi), P5 (Allegra Hemi)
 **Why it matters:** Israel's father's name tests the 1957 Bernard Shapira candidate (Q40) and closes Q6 and Q10. A burial record may also give Simha's country of birth.
 
 **Contact:** Herzliya burial society (חברה קדישא הרצליה) · https://www.kadisha-herzeliya.co.il/  
-Online deceased locator and contact details on the site; look up the society's current site if this address fails.
+The address above did not resolve on 28.12.2026: look up the society's current site, email or phone.
 
 **Steps:**
 
-1. Search the Herzliya burial society's locator and other grave indexes (BillionGraves 'Herzliya Pinsker Old Cemetery', JewishGen JOWBR cemetery ISR-11394) for שפירא ישראל and for שמחה or אליגרה with המי or חמי.
-2. Save the record or the gravestone photo; note the plot, the dates and the father's name.
-3. If the online search fails, send the email below.
+1. Already checked on 28.12.2026 (see the research log): BillionGraves 'Herzliya Pinsker Old Cemetery' has Simha Hemi (record 17407573, no plot) and no Israel Shapira; JOWBR needs a JewishGen login (ask the owner); kadisha-herzeliya.co.il did not resolve.
+2. Find the Herzliya burial society's current website or contact and search its deceased locator for שפירא ישראל and for שמחה or אליגרה with המי or חמי. The new Herzliya cemetery opened in 2011, so if Israel died that year he may be buried there rather than in the old cemetery: check both.
+3. Save the record or the gravestone photo; note the plot, the dates and the father's name.
+4. If the online search fails, send the email below.
 
 **Draft email (Hebrew).** Subject: בקשת מידע על קבורה: ישראל שפירא ושמחה המי, בית העלמין הישן בהרצליה
 
@@ -285,8 +287,8 @@ Online deceased locator ('איתור נפטרים'); contact details on the site
 
 **Steps:**
 
-1. Search the locator for המי יוסף and חמי יוסף, and by the date of death, 7.2.1969.
-2. If he is not found, send the email below.
+1. BillionGraves confirms the grave (record 12436159) but shows no plot; kadisha.biz was under maintenance on 28.12.2026. Try the locator again: המי יוסף, חמי יוסף, and the date of death 7.2.1969.
+2. If it is still unavailable, or he is not found, send the email below.
 
 **Draft email (Hebrew).** Subject: בקשת מידע על קבורה: יוסף המי, בית העלמין חולון, 1969
 
@@ -341,29 +343,6 @@ Thank you,
 **Done when:** The preliminary email is sent and the reply logged.
 
 Related: questions Q29, Q25, Q40, Q5; people P4 (Joseph Hemi), P5 (Allegra Hemi), P3 (Sarina Hemy), P6 (Clement Hemy), P17 (Bernard Shapira), P2 (Isidore Shapira), P16 (Felix Shapira); sources S5, S6, S3, S10.
-
-#### A10 · Web search · Israel State Archives catalogue: files on the Hemy and Shapira families
-
-> קטלוג ארכיון המדינה: תיקים על משפחות המי ושפירא. תיקי עלייה, דרכונים ואזרחות מתקופת המנדט, ותיקי שינוי שם. הקטלוג חוסם גישה אוטומטית מהמחשב שלנו.
-
-**Goal:** Search the Israel State Archives catalogue for files naming the family, and order scanning of the relevant ones.
-
-**Why it matters:** Could show when Joseph came (Q25), Mandate-era papers if Joseph was born in Haifa or Simha lived in Tiberias (Q24, Q54), and the Shapira family's arrival (Q5, Q39).
-
-**Contact:** Israel State Archives · https://catalog.archives.gov.il/  
-Catalogue search; scanning requests through the site
-
-**Steps:**
-
-1. Search המי, חמי, חאמי, Hemy, Hemi and Hami (with יוסף/Joseph/Giuseppe, שמחה/Semha/Allegra, Clement), and שפירא, Shapira or Chapira with Isidore/Israel, Felix/Saadia or Bernard.
-2. Look especially for Mandate-period citizenship and passport files (including applications by people born in Palestine and living in Egypt), immigration files and name-change files.
-3. List file numbers and titles, and request scanning of undigitized files that fit. Clement Hemy's passport and immigration file is already known (S4).
-
-**Ask the owner first:** Creating an account in the owner's name, if the site requires one.
-
-**Done when:** The results are listed (including 'nothing found') and scanning is requested where relevant.
-
-Related: questions Q39, Q25, Q24, Q5; people P4 (Joseph Hemi), P5 (Allegra Hemi), P2 (Isidore Shapira), P16 (Felix Shapira), P17 (Bernard Shapira); sources S4.
 
 #### A11 · Search + email · Alliance Israélite Universelle archives: Tiberias school records and reports, 1895–1910
 
@@ -521,7 +500,7 @@ Related: questions Q5, Q40, Q57, Q36; people P62 (Azar Hami), P63 (Masouda Hami)
 
 **Steps:**
 
-1. Search for Hemy, Hémy, Hemi, Hami, Mordoh (with Joseph), Elazra/Lazra, Rousso, Swery/Souery and Shapira/Chapira in the National Library of Israel's Historical Jewish Press (L'Aurore, La Tribune Juive, Israël), in Gallica (French-language papers of Egypt, where digitized) and in the AIU digital library (Revue Israélite d'Égypte after 1913).
+1. The French-language Jewish papers of Egypt in the National Library of Israel's Historical Jewish Press were searched for Hemy (1910–1959) on 28.12.2026 with nothing relevant. Search them for the other names: Hami, Mordoh (with Joseph), Elazra/Lazra, Rousso, Swery/Souery, Shapira/Chapira; and search Gallica (French-language papers of Egypt, where digitized) and the AIU digital library (Revue Israélite d'Égypte after 1913) for all of them, including Hemy.
 2. The Egyptian Gazette: Felix Hemy was its financial editor in 1941. Find his bylines or mentions to tell whether he is Joseph's son (then 21) or an older relative.
 3. Save page images with full citations.
 
@@ -529,7 +508,50 @@ Related: questions Q5, Q40, Q57, Q36; people P62 (Azar Hami), P63 (Masouda Hami)
 
 Related: questions Q38, Q36, Q50, Q55; people P4 (Joseph Hemi), P5 (Allegra Hemi), P8 (Marc Hemi), P9 (Felix Hemi), P55 (Nina Hemi); sources S8, S16.
 
+#### A23 · Web search · Marc Hemy in Israel: work at Maariv, death and grave
+
+> מארק המי בישראל: עבודה במעריב, פטירה וקבר. ב-1969 פרסם מעריב מודעת תנחומים למארק על מות אביו יוסף, בחתימת העיתון עצמו, כך שמארק כנראה עבד שם. לחפש מתי עלה, איפה עבד, ומתי ואיפה נפטר ונקבר.
+
+**Goal:** Marc Hemy, born 8.12.1914, Joseph's son, was in Israel in February 1969: Maariv published a condolence notice to him and his family on his father's death (S24). The notice is signed by the newspaper itself, which usually means the bereaved worked there; in 1941 he worked at a printing works in Cairo (S8). Find when he came to Israel, where he worked, and when and where he died and is buried.
+
+**Why it matters:** He is the first of Sharina's brothers known to have lived in Israel (Q45); his grave would give his Hebrew name and his father's name, and his records may name the siblings abroad (Q58).
+
+**Steps:**
+
+1. Israeli grave indexes (burial-society locators, BillionGraves): מרק, מארק, מרקו or מרדכי with המי or חמי, born about 1914.
+2. National Library of Israel Historical Jewish Press: מרק המי, מארק המי, מרקו המי in Maariv and other papers, 1950–2000 (staff news, family notices, his own death notice).
+3. Note his wives Vicky and Fanny and his daughters Andrée and Rosi only as identifiers; do not contact living relatives without the owner's approval.
+
+**Ask the owner first:** Contacting living relatives.
+
+**Done when:** His death and burial are found, or the searches are logged.
+
+Related: questions Q45, Q58; people P8 (Marc Hemi), P4 (Joseph Hemi), P13 (Vicky Hemi), P15 (Fanny Hemi), P24 (Andrée Lahav), P25 (Rosi Hemi); sources S24, S8.
+
 ### Priority 3
+
+#### A10 · Web search · Israel State Archives catalogue: files on the Hemy and Shapira families
+
+> קטלוג ארכיון המדינה: תיקים על משפחות המי ושפירא. חלק מהחיפוש כבר נעשה (בלי תוצאות ליוסף ולמשפחת שפירא). נשאר לחפש בכתיבים חאמי ו-Hami, את שמחה ואת שם הנעורים לזרה/אלעזרא, ותיקי אזרחות מתקופת המנדט.
+
+**Goal:** Search the Israel State Archives catalogue for files not yet covered. Already searched on 28.12.2026 with no result: Hemy, המי יוסף, חמי יוסף, and Shapira with Isidore, Felix or Bernard (the only Hemy file is Clement's, S4).
+
+**Why it matters:** Could show when Joseph came (Q25), Mandate-era papers if Joseph was born in Haifa or Simha lived in Tiberias (Q24, Q54), and the Shapira family's arrival (Q5, Q39).
+
+**Contact:** Israel State Archives · https://catalog.archives.gov.il/  
+Catalogue search; scanning requests through the site
+
+**Steps:**
+
+1. Search חאמי, Hami, Chami; שמחה המי, Semha or Allegra Hemy; Lazra, Elazra, לזרה, אלעזרא (Simha's maiden name); שפירא with ישראל, סעדיה or ברנרד in Hebrew.
+2. Look especially for Mandate-period citizenship and passport files (including applications by people born in Palestine and living in Egypt) and name-change files.
+3. List file numbers and titles, and request scanning of undigitized files that fit.
+
+**Ask the owner first:** Creating an account in the owner's name, if the site requires one.
+
+**Done when:** The results are listed (including 'nothing found') and scanning is requested where relevant.
+
+Related: questions Q39, Q25, Q24, Q5; people P4 (Joseph Hemi), P5 (Allegra Hemi), P2 (Isidore Shapira), P16 (Felix Shapira), P17 (Bernard Shapira); sources S4.
 
 #### A17 · Email · Israel Museum and Jewish Museum London: the Haggadah by Mordechai Hami
 
@@ -720,6 +742,7 @@ Questions phrased with "your" are addressed to Sharina: "your father" is Joseph 
 - **S18**: French register of deaths (INSEE): Annette Hemy, born 29.6.1924 in Alexandria, died 7.12.2017 in Paris 16e <https://deces.matchid.io/search?q=Annette+Hemy>
 - **S20**: Immigrant list, ship Hermes from Egypt, 10 May 1957, list page 1, rows 21–25: Aburabia family with 'Hemi Flor, 1898' <https://journaliststudio.google.com/pinpoint/document-view?collection=585158a3cc8e02af&docid=fb14fa017ee99837_585158a3cc8e02af>
 - **S21**: Family group chat 'Hami & Hemy' (2021–2026)
+- **S24**: Maariv condolence notice for Joseph Hemi <https://www.nli.org.il/he/newspapers/mar/1969/02/09/01/article/50.3>
 
 ## How to report results
 

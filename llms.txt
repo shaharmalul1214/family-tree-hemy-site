@@ -4,7 +4,7 @@
 
 ## For AI agents
 
-- [Research tasks for AI agents](agent-tasks.md): concrete tasks (emails to archives, online requests, searches), rules, the family in brief, spellings, and the reporting format. Start here.
+- [Research tasks for AI agents (web page)](agent-tasks.html) and [plain text](agent-tasks.md): concrete tasks (emails to archives, online requests, searches), rules, the family in brief, spellings, and the reporting format. Start here.
 - [All data](data.js): `window.FAMILY = {...}` (JSON) with people, relations, places, sources, questions, stories, research log, agent instructions and tasks.
 
 ## Site

@@ -6,4 +6,4 @@ Open `index.html` in a browser, or visit the GitHub Pages site of this repositor
 
 ## For AI agents
 
-Research tasks for an AI agent with email and web access (whom to write to, what to search, rules and the reporting format) are on the site's "Agent tasks" tab and, as plain text, in [`agent-tasks.md`](agent-tasks.md); [`llms.txt`](llms.txt) points to both. `agent-tasks.md` is generated from `data.js` with `python3 tools/build_agent_tasks.py`.
+Research tasks for an AI agent with email and web access (whom to write to, what to search, rules and the reporting format) are on the site's "Agent tasks" tab and, without JavaScript, in [`agent-tasks.html`](agent-tasks.html) and [`agent-tasks.md`](agent-tasks.md); [`llms.txt`](llms.txt) points to them. Both files are generated from `data.js` with `python3 tools/build_agent_tasks.py`.

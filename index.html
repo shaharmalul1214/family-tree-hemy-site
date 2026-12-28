@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Family tree</title>
-<link rel="alternate" type="text/markdown" href="agent-tasks.md" title="Research tasks for AI agents">
+<link rel="alternate" type="text/html" href="agent-tasks.html" title="Research tasks for AI agents">
+<link rel="alternate" type="text/markdown" href="agent-tasks.md" title="Research tasks for AI agents (plain text)">
 <style>
 :root{
   --bg:#f7f4ee;--panel:#fffdf9;--ink:#2b2620;--ink2:#463f35;--muted:#6b6358;--line:#e3dccd;--line2:#cdc3af;--soft:#f2ede3;
@@ -312,7 +313,7 @@ details summary{cursor:pointer;padding:6px 0}
   <div class="search"><input id="q" type="search" placeholder="Search names, any spelling (⌘K)" autocomplete="off" aria-label="Search people"><div id="qres"></div></div>
 </header>
 <nav id="tabs"></nav>
-<main><section id="view"><div class="empty" dir="ltr" lang="en"><h2>Hemy · Shapira family tree</h2><p>This page is drawn by JavaScript from <a href="data.js">data.js</a>.</p><p><b>For AI agents:</b> research tasks, rules and the reporting format are in plain text at <a href="agent-tasks.md">agent-tasks.md</a> (summary: <a href="llms.txt">llms.txt</a>).</p></div></section><aside id="drawer" hidden></aside></main>
+<main><section id="view"><div class="empty" dir="ltr" lang="en"><h2>Hemy · Shapira family tree</h2><p>This page is drawn by JavaScript from <a href="data.js">data.js</a>.</p><p><b>For AI agents:</b> research tasks, rules and the reporting format are at <a href="agent-tasks.html">agent-tasks.html</a> (static page) and <a href="agent-tasks.md">agent-tasks.md</a> (plain text); summary: <a href="llms.txt">llms.txt</a>.</p></div></section><aside id="drawer" hidden></aside></main>
 <div id="modal" hidden></div>
 <script src="data.js"></script>
 <script>
@@ -338,7 +339,7 @@ en: {
   stories: ["story", "stories"], openQs: ["open question", "open questions"],
   updated: t => "updated " + t,
   tabs: { tree: "Tree", stories: "Stories", people: "People", timeline: "Timeline", map: "Map", documents: "Documents", questions: "Open questions", tasks: "Agent tasks", log: "Research log" },
-  agentPlain: "Plain text for AI agents:", overviewH: "All tasks", thTask: ["Task", "Priority", "Type", "Title"],
+  agentPlain: "Static versions for AI agents:", overviewH: "All tasks", thTask: ["Task", "Priority", "Type", "Title"],
   taskKinds: { email: "Email", request: "Online request", web: "Web search", "web+email": "Search + email", prepare: "Prepare for the family" },
   taskPrio: { 1: "Priority 1", 2: "Priority 2", 3: "Priority 3" }, noTasks: "No tasks yet.",
   badge: { documented: "doc", family: "family", guess: "guess" },
@@ -418,7 +419,7 @@ he: {
   stories: ["סיפור", "סיפורים"], openQs: ["שאלה פתוחה", "שאלות פתוחות"],
   updated: t => "עודכן " + t,
   tabs: { tree: "עץ", stories: "סיפורים", people: "אנשים", timeline: "ציר זמן", map: "מפה", documents: "מסמכים", questions: "שאלות פתוחות", tasks: "משימות לסוכן", log: "יומן מחקר" },
-  agentPlain: "גרסת טקסט לסוכני AI:", overviewH: "כל המשימות", thTask: ["משימה", "עדיפות", "סוג", "כותרת"],
+  agentPlain: "גרסאות סטטיות לסוכני AI:", overviewH: "כל המשימות", thTask: ["משימה", "עדיפות", "סוג", "כותרת"],
   taskKinds: { email: "מייל", request: "בקשה מקוונת", web: "חיפוש ברשת", "web+email": "חיפוש ומייל", prepare: "הכנה למשפחה" },
   taskPrio: { 1: "עדיפות 1", 2: "עדיפות 2", 3: "עדיפות 3" }, noTasks: "אין עדיין משימות.",
   badge: { documented: "מתועד", family: "סיפור משפחתי", guess: "השערה" },
@@ -1190,7 +1191,7 @@ function renderTasks(v) {
   const head = `<div class="sec agentbox"><h2 dir="auto">${esc(he ? (A.title_he || A.title || "") : (A.title || ""))}</h2>
     <p dir="auto">${linkify(he ? (A.intro_he || A.intro || "") : (A.intro || ""))}</p>
     ${A.owner ? `<p dir="ltr" lang="en" class="small ltr">${esc(A.owner)}</p>` : ""}
-    <p class="small" dir="auto">${T("agentPlain")} <a href="agent-tasks.md" dir="ltr">agent-tasks.md</a> · <a href="data.js" dir="ltr">data.js</a> · <a href="llms.txt" dir="ltr">llms.txt</a></p></div>`;
+    <p class="small" dir="auto">${T("agentPlain")} <a href="agent-tasks.html" dir="ltr">agent-tasks.html</a> · <a href="agent-tasks.md" dir="ltr">agent-tasks.md</a> · <a href="data.js" dir="ltr">data.js</a> · <a href="llms.txt" dir="ltr">llms.txt</a></p></div>`;
   const kinds = T("taskKinds");
   const overview = `<div class="sec"><h3>${T("overviewH")} <span class="muted">(${list.length})</span></h3><div class="twrap"><table class="t"><thead><tr>${T("thTask").map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${list.map(t => `<tr><td><button class="linklike" data-task="${esc(t.id)}">${esc(t.id)}</button></td><td>${esc(t.priority)}</td><td>${esc(kinds[t.kind] || t.kind)}</td><td dir="auto">${esc(he ? (t.title_he || t.title) : t.title)}</td></tr>`).join("")}</tbody></table></div></div>`;
   const spell = arr(A.spellings).length ? `<ul>${A.spellings.map(x => `<li><b>${esc(x.what)}:</b> <span dir="auto">${esc(x.forms)}</span></li>`).join("")}</ul>` : "";
