@@ -4484,13 +4484,13 @@ window.FAMILY = {
    "id": "S32",
    "kind": "record",
    "title": "Isaac Pisa (Alliance, Casablanca), report 23.9.1907 on the August 1907 riots and relief lists",
-   "repository": "Alliance Israélite Universelle; archive reference AIU MOROCCO II C 3",
+   "repository": "Alliance Israélite Universelle (printed report)",
    "url": "https://sammlungen.ub.uni-frankfurt.de/download/pdf/2589327.pdf",
    "language": "French",
    "people": [
     "P5"
    ],
-   "note": "About 30 Jews killed and 250 women and children kidnapped in Casablanca, August 1907; named relief lists including orphans were kept by the temporary committee (AIU MOROCCO II C 3) but the names were not published. Allegria would have been about 13. Any link to her orphaning is a hypothesis only."
+   "note": "About 30 Jews killed and 250 women and children kidnapped in Casablanca, August 1907; named relief lists including orphans were kept by the temporary committee, but the names were not published and the lists survival/location is undocumented. Correction 29.12.2026: AIU MOROCCO II C 3 is 1934-1941 general situation per the USHMM finding aid, not the 1907 Casablanca relief, and must not be cited as the orphan-list location. Allegria would have been about 13. Any link to her orphaning is a hypothesis only."
   },
   {
    "id": "S33",
@@ -6646,7 +6646,7 @@ window.FAMILY = {
     "S32",
     "S33"
    ],
-   "result": "Family (29.12.2026): grandmother Sharina recalls Allegria said her whole family, or part, perished in the Safed or Tiberias earthquake, possibly later; her memory is hazy. Documented check: 1837 mass quake about 57 years before Allegria b~1894; 11.7.1927 she was about 33 in Egypt and JTA reported no Jewish casualties in the country; no lethal Safed/Tiberias quake in her childhood; later lists checked contain no Lazra (Safed 1929, Tiberias flood 1934 no public named list, Tiberias 1938 all 19 named, no Lazra). Inference: tradition likely compressed an earlier generation or another event; not a disproof of Tiberias/Safed origin. Casablanca Aug 1907 riots about 30 killed/250 kidnapped at her age about 13, named relief/orphan lists created (AIU MOROCCO II C 3), names unpublished; hypothesis only. Esther stays open: Joseph's sister vs Ezer+Masouda's daughter vs Allegria-side Esther Alezra; two Esthers/two Flors noted, Sephardi naming after aunts possible."
+   "result": "Family (29.12.2026): grandmother Sharina recalls Allegria said her whole family, or part, perished in the Safed or Tiberias earthquake, possibly later; her memory is hazy. Documented check: 1837 mass quake about 57 years before Allegria b~1894; 11.7.1927 she was about 33 in Egypt and JTA reported no Jewish casualties in the country; no lethal Safed/Tiberias quake in her childhood; later lists checked contain no Lazra (Safed 1929, Tiberias flood 1934 no public named list, Tiberias 1938 all 19 named, no Lazra). Inference: tradition likely compressed an earlier generation or another event; not a disproof of Tiberias/Safed origin. Casablanca Aug 1907 riots about 30 killed/250 kidnapped at her age about 13, named relief/orphan lists created, names unpublished, survival/location undocumented (AIU MOROCCO II C 3 is 1934-1941 general situation per USHMM, not 1907 relief — correction); hypothesis only. Esther stays open: Joseph's sister vs Ezer+Masouda's daughter vs Allegria-side Esther Alezra; two Esthers/two Flors noted, Sephardi naming after aunts possible."
   },
   {
    "date": "2026-12-29",
@@ -6677,7 +6677,7 @@ window.FAMILY = {
     "P4",
     "P17"
    ],
-   "result": "Correction/precision: Nantes Casablanca primata 245EC has gaps 1905-09 and 1911-12, BUT duplicata at La Courneuve 486QO covers Casablanca 1889-1911 (1901-1917 series), with a free online form for consular acts 1900-1925; French citizens/protected only, so absence would not refute presence in Casablanca. La Bourse égyptienne 19.3.1942 engagement OCR lead is almost certainly Henri Haïm, not Hemy — ruled out as a Hemy lead pending the page image, do not use. JDC Transmigrants Egypt section: 13 names, no Shapira/Rousso/Sarina."
+   "result": "Correction/precision: Nantes Casablanca primata 245EC has gaps 1905-09 and 1911-12, BUT duplicata at La Courneuve 486QO covers Casablanca 1889-1911 (1901-1917 series), with a free online form for consular acts 1900-1925; French citizens/protected only, so absence would not refute presence in Casablanca. La Bourse égyptienne 19.3.1942 engagement OCR lead is almost certainly Henri Haïm, not Hemy — ruled out as a Hemy lead pending the page image, do not use. JDC Transmigrants Egypt section: 13 names, no Shapira/Rousso/Sarina. Tangier old-cemetery searchable map is unverified; the Yahasra site covers the new Route de Rabat cemetery."
   }
  ],
  "agent": {
