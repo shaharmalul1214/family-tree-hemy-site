@@ -42,7 +42,7 @@ window.FAMILY = {
   "title": "Mother's family: Shapira and Hemi",
   "title_he": "משפחת אמא: שפירא והמי",
   "rootId": "P0",
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
  },
  "people": [
   {
@@ -4420,6 +4420,97 @@ window.FAMILY = {
     "P5"
    ],
    "note": "Secondary source quoting contemporary press; dates the gala-dress story window to 1932-1934."
+  },
+  {
+   "id": "S27",
+   "kind": "record",
+   "title": "French register of deaths (INSEE): Morocco-born ALEZRA and ELZRA deaths in France",
+   "repository": "INSEE, Fichier des personnes décédées (via acte-deces.fr)",
+   "url": "https://www.acte-deces.fr/recherche-deces-famille-alezra",
+   "language": "French",
+   "people": [
+    "P5"
+   ],
+   "note": "Documented existence only; INSEE gives no parents or spouse, so no kinship to Allegria is proven. Morocco-born ALEZRA: Salomon 1906, Esther 1907 (died Marseille 4.1.1994, acte 21/R1), Zarie 1913 (died Drancy 23.12.1989, acte 585), Sarah 1928, Rebecca 1930. Alice ELZRA born Morocco 29.10.1926, died Quesnoy-sur-Deûle 5.3.2002, acte 13 (https://www.acte-deces.fr/recherche-deces-famille-elzra). 1 January birth dates are probably year-only placeholders. Secondary claims of specific birth cities (Tafilalet, Boudenib) are unverified and are not stated as fact. Full death acts requested free on 2026-12-29; the parents fields are the decisive test."
+  },
+  {
+   "id": "S28",
+   "kind": "record",
+   "title": "French register of deaths (INSEE): Maurice HAMY and Egypt-born ROUSSO deaths in France",
+   "repository": "INSEE, Fichier des personnes décédées (via acte-deces.fr / GénéaFrance)",
+   "url": "https://www.acte-deces.fr/recherche-deces-famille-hamy",
+   "language": "French",
+   "people": [
+    "P4",
+    "P11",
+    "P22"
+   ],
+   "note": "Maurice HAMY born in Egypt 22.2.1915 (Cairo per GénéaFrance, decoding the same INSEE file, not an independent source), died Férolles-Attilly 28.7.1994, acte 167; the only Egypt-born person among 371 HAMY deaths in France since 1970. Parents/spouse not in INSEE; link to Joseph unproven, full act requested free 2026-12-29. Egypt-born ROUSSO cohort: Suzanne 1913, Anna 1915, Albert 1924, Jacqueline 1927, Sabatino 1929 (https://www.acte-deces.fr/recherche-deces-famille-rousso); Annette is registered under her maiden name HEMY [S18]. Sibling links among the cohort are unproven."
+  },
+  {
+   "id": "S29",
+   "kind": "record",
+   "title": "Alexandria Actes de Notoriété transcription (Farhi): Fortunée née Lazraa, wife of Ezra Setton",
+   "url": "https://www.farhi.org/Documents/Alexandria%20Actes.html",
+   "language": "French",
+   "people": [
+    "P5"
+   ],
+   "note": "The only two LAZRAA mentions in the transcribed Alexandria Actes de Notoriété (1910–1940) are Fortunée, wife of Ezra Setton; children Albert 1918 (transcription conflict 4.3 vs 4.5), André 1920, Freddy 1923, Denise 1925. No parents, age or birthplace. Documented person; kinship to Allegria is a guess only. The transcription is selective, so absence of HEMY/ALEZRA there proves nothing."
+  },
+  {
+   "id": "S30",
+   "kind": "record",
+   "title": "Dutch National Archive index: Benlezraa, S. (Tangier Legislative Assembly file 106)",
+   "repository": "Nationaal Archief, archive 2.05.120 (Dutch representative, Tangier)",
+   "url": "https://www.nationaalarchief.nl/onderzoeken/archief/2.05.120/beschrijving/appendices",
+   "language": "Dutch",
+   "people": [
+    "P5"
+   ],
+   "note": "Index entry 'Benlezraa, S.' in file 106, on the organisation of the Tangier Legislative Assembly 1929–1956 including members' appointments. Independent corroboration of a Benlezraa linked to the Assembly, matching the secondary account of Simon Belezra, technical director of Tangier's first tobacco factory, elected/appointed 1930. Identity with Simeon BenLezra born 1886 in a single unsourced Geneanet tree, his parents, and any link to Allegria remain unproven; Hanna vs Aicha Benamor conflict is open. Do not merge."
+  },
+  {
+   "id": "S31",
+   "kind": "website",
+   "title": "Yahasra: Lezra / Benlezra burials and Alliance pupils (aggregate)",
+   "url": "https://cimetierejuifagadir.com/name-origins/lezra",
+   "people": [
+    "P5"
+   ],
+   "note": "Aggregate counts only, no first names: 7 of 8 Lezra/Benlezra burials in Tangier Route de Rabat cemetery (opened 1935, so post-1935 burials), 21 of 22 Alliance pupils 1934–1963 in Tangier. A generation after Allegria; no named link to her."
+  },
+  {
+   "id": "S32",
+   "kind": "record",
+   "title": "Isaac Pisa (Alliance, Casablanca), report 23.9.1907 on the August 1907 riots and relief lists",
+   "repository": "Alliance Israélite Universelle; archive reference AIU MOROCCO II C 3",
+   "url": "https://sammlungen.ub.uni-frankfurt.de/download/pdf/2589327.pdf",
+   "language": "French",
+   "people": [
+    "P5"
+   ],
+   "note": "About 30 Jews killed and 250 women and children kidnapped in Casablanca, August 1907; named relief lists including orphans were kept by the temporary committee (AIU MOROCCO II C 3) but the names were not published. Allegria would have been about 13. Any link to her orphaning is a hypothesis only."
+  },
+  {
+   "id": "S33",
+   "kind": "record",
+   "title": "Jewish Telegraphic Agency, 13.7.1927, on the 11 July 1927 earthquake",
+   "repository": "Jewish Telegraphic Agency",
+   "people": [
+    "P5"
+   ],
+   "note": "Contemporary report: no casualties were reported among the Jewish population in the country; a Tiberias synagogue was destroyed. Allegria, born about 1894, was about 33 and living in Egypt in 1927. Together with the 1837 Safed/Tiberias earthquake (about 57 years before her birth) and no lethal Safed/Tiberias earthquake in her childhood, this makes a compressed earlier-generation or other-event tradition likely — an inference, not a disproof of a Tiberias/Safed origin."
+  },
+  {
+   "id": "S34",
+   "kind": "website",
+   "title": "Geneanet tree (David Gordon): Jacob BenLezra of Tangier, Aicha Benamor, Simeon born 1886",
+   "url": "https://gw.geneanet.org/dgordon?lang=pt&m=P&v=aicha",
+   "people": [
+    "P5"
+   ],
+   "note": "Single unsourced online tree, guess level only: Jacob BenLezra died Tangier 1.7.1906, wife Aicha Benamor, son Simeon born 8.8.1886, married Dina Sebbon in Oran 9.10.1912. No independent confirmation found. Aicha conflicts with Hanna as Allegria's mother; two wives/half-siblings, a different Jacob, or a tree error are all open. The Oran 1912 marriage act (ANOM) would name Simeon's parents."
   }
  ],
  "questions": [
@@ -5719,6 +5810,66 @@ window.FAMILY = {
     "The Abbazia was an Italian steamer of the Adriatica di Navigazione company, one of only two of its ships to survive the Second World War. Requisitioned by the Allies and then chartered to Tirrenia, it reopened the first post-war service between Naples and Sardinia in December 1944 [S23]. On 30 August 1949 it brought about two hundred immigrants to Tel Aviv port, Clement among them [S3]."
    ],
    "open_en": "No famous passenger was found on any of these voyages or on Bernard Shapira's 1957 flight, though not every name on the lists was checked in depth."
+  },
+  {
+   "id": "T13",
+   "title": "עדכון מחקר 29.12.2026: מה מאומת, מה משפחתי ומה השערה",
+   "period": "2026",
+   "status": "mixed",
+   "lead": "אין עדיין פריצת דרך: שום רשומה חדשה לא סגרה את מקום הלידה של [[P5|אלגריה]], את שירותו של [[P4|יוסף]] באיטליה או את [[P17|ברנרד]], ואין שרשרת מתועדת של עשרה דורות לאף קו. ההתקדמות היא מועמדים מתועדים, תשע תעודות פטירה מלאות שהוזמנו חינם וממתינות, וצמצום של כמה מסורות. ההשערות רשומות כאן בנפרד, מסומנות כהשערות, ולא נכנסו לעץ כעובדות.",
+   "paragraphs": [
+    "מתועד: במרשם הפטירות הצרפתי (INSEE) רשומים ילידי מרוקו בשם Alezra: Salomon (1906), Esther (1907, נפטרה במרסיי ב-4.1.1994), Zarie (1913, נפטרה ב-Drancy ב-23.12.1989), Sarah (1928) ו-Rebecca (1930), וגם Alice Elzra, ילידת מרוקו 29.10.1926 [S27]. Maurice Hamy נולד במצרים ב-22.2.1915 ונפטר בצרפת ב-1994, היחיד יליד מצרים בין 371 פטירות Hamy שם [S28]. ב-INSEE אין שמות הורים או בני זוג, ותאריכי 1 בינואר הם כנראה שנה בלבד. קיום האנשים מתועד; קשר לאלגריה או ליוסף לא הוכח לאף אחד מהם.",
+    "מתועד: תשע בקשות חינמיות לתעודות פטירה מלאות נשלחו וממתינות, בלי ששולם דבר: Esther במרסיי (בקשה 73-29659), Salomon ב-Sarcelles, Sarah בפריז, Rebecca ב-Villeurbanne, Annette Hemy ו-Albert Rousso בפריז, Maurice Hamy ב-Férolles-Attilly, Zarie ב-Drancy ו-Alice ב-Quesnoy-sur-Deûle. שדה ההורים בתעודות הוא המבחן המכריע לכמה מההשערות שלמטה.",
+    "מתועד: Fortunée Lazraa באלכסנדריה, אשת Ezra Setton, עם ילדים מ-1918 עד 1925, בלי שמות הורים או מקום לידה [S29]. בטנג'יר, Simon Belezra מופיע במקור משני כמנהל טכני של מפעל הטבק הראשון וכחבר האספה המחוקקת מ-1930, ואינדקס הארכיון הלאומי ההולנדי רושם Benlezraa בהקשר אותה אספה [S30]. קבורות ותלמידי Alliance בשם Lezra/Benlezra מרוכזים בטנג'יר, אבל בלי שמות פרטיים ובדור מאוחר יותר [S31].",
+    "משפחתי, כפי שסופר ב-29.12.2026: סבתא שרינה זוכרת שאמה אלגריה סיפרה שכל משפחתה, או חלק ממנה, נספתה ברעידת האדמה בצפת או בטבריה, אולי גם מאוחר יותר. הבדיקה המתועדת: הרעידה הגדולה של 1837 הייתה כ-57 שנה לפני לידתה; ב-11.7.1927 הייתה כבת 33 במצרים, ודיווח בן התקופה אומר שלא היו נפגעים יהודים בארץ [S33]; בילדותה לא הייתה רעידה קטלנית בצפת או בטבריה, וברשימות מאוחרות שנבדקו (צפת 1929, טבריה 1938) אין Lazra. ההסקה, לא הוכחה: המסורת כנראה דחוסה מדור קודם או מאירוע אחר. זה לא מפריך מוצא מטבריה או מצפת.",
+    "משפחתי: הזיכרון של סבתא שרינה מעומעם, ולכן אסתר נשארת פתוחה משלושת הכיוונים ולא נסגרת: אחות של יוסף, בת של עזר ומסעודה, או Esther Alezra מצד אלגריה. בעץ יש שתי אסתר ושתי פלור בשני דורות, וייתכן שבני דודים נקראו על שם דודות, כמנהג ספרדי, או שזיכרון העלה או הוריד דור.",
+    "השערות, צד אלגריה (guess, לא בעץ): Esther, Salomon ו-Zarie יכולים להיות אחים של אלגריה, ו-Sarah, Rebecca ו-Alice דור הבא או ענף אחר, אבל יש מתח כרונולוגי אם ההורים מתו בילדותה. Fortunée Lazraa יכולה להיות אחות או קרובה. Simon/Simeon מטנג'יר יכול להיות אח, אביו Jacob יכול להיות אביה, וחנה מול Aicha Benamor יכולות להיות שתי נשים ואחים למחצה, טעות בעץ או Jacob אחר [S34]. מסלולי אלגריה מדורגים כהשערות: נולדה בקזבלנקה, ילדות בטבריה או בצפת, התייתמה ונשלחה למצרים; נולדה וגדלה בקזבלנקה והוריה נהרגו בפרעות אוגוסט 1907 כשהייתה כבת 13 [S32]; או נולדה בטבריה או בצפת להורים מרוקאים והכרטיס מ-1951 רשם מוצא או טעות. מוצא המשפחה מתאפילאלת, שם מתועד אשכול Elzra, הוא השערה נוספת, וקשר ליעקב אלזרע משם לא הוכח. מה שיכריע: שמות ההורים בתעודות Esther ו-Salomon, מעשה הנישואין באוראן 1912, רישומי נאנט 92PO/C/63 ונפוס טבריה 1903.",
+    "השערות, צד יוסף (guess): Maurice Hamy יכול להיות בן של יוסף, שהיה כבן 27 ב-1915, וגם אחיין או חסר קשר; תעודת הפטירה שלו תכריע. יוסף יכול היה להיות אזרח או מוגן איטלקי יליד חיפה, עם פטור זמני מגיוס בחו\"ל או שירות בחלונות 1908–1910, לוב 1911–1912, מלחמת העולם הראשונה או פלוגת הציידים הארץ-ישראלית 1917–1918; שום שירות לא הוכח. Clara ו-Rachel יכולות להיות אחיות, אחיות למחצה, דודה או טעות בדיווח ליבורנו, ו-Felix מול Yitzhak כשם אבי מרדכי יכול להיות אותו אדם בשם אזרחי ועברי, או בלבול דורות. Hemsi אצל Lola יכול להיות כתיב משפחתי נוסף או שגיאת תעתיק [S25].",
+    "השערות, שפירא ורוסו (guess): ברנרד שעלה ב-13.1.1957 הוא כנראה אביו של ישראל, והגעתו מתאימה כרונולוגית לאונייה Misr שהגיעה לנאפולי ב-6.1.1957, אבל אין רשימת נוסעים שמית. איזידור כנראה הגיע למצרים ממזרח אירופה בין 1881 ל-1894, ושרינה כנראה Sarina ספרדייה או מקומית; שם נעוריה לא נמצא. Albert Rousso ו-Annette Hemy הם כנראה הוריו של ההיסטוריון Henry Rousso, ו-Martine כנראה אחותו, וקבוצת Rousso ילידי מצרים בצרפת כנראה אחים; שמות הוריו של Henry לא מופיעים במקורות ציבוריים, ותעודות פריז יכריעו [S28].",
+    "שליליים ותיקונים: אין עדיין תשובה מהותית מאף ארכיון, רק אישורי קבלה ומספרי תיק. בית העלמין חולון נפתח ב-1964, לא ב-1976. אישורי הנישואין מאלכסנדריה בספרייה הלאומית הם מ-1934–35 בלבד ולא יכסו נישואין סביב 1912. אין Felix Lazra במצרים 1941, זה ערבוב של Felix Hemy עם Massoud/Felix מלונדון. מקום לידתו והוריו של Eliaou Alezra לא הוכחו. היעדים הבאים, חינם: ANOM אוראן נישואין 1912, נאנט 92PO/C/63, נפוס טבריה וחיפה, דוח הקהילה האשכנזית בקהיר 1938 ב-IGRA, בדיקת פרופיל JewishGen בערב 29.12.2026, עיתונות JPress, מפקדי מונטיפיורי ורשימות עולים של ברנרד וקלמנט."
+   ],
+   "people": [
+    "P5",
+    "P4",
+    "P17",
+    "P11",
+    "P22",
+    "P12"
+   ],
+   "sources": [
+    "S27",
+    "S28",
+    "S29",
+    "S30",
+    "S31",
+    "S32",
+    "S33",
+    "S34",
+    "S25",
+    "S18"
+   ],
+   "open": "ממתינים לתשע התעודות ולתשובות הארכיונים. עד אז כל המועמדים נשארים מחוץ לעץ, וההשערות מסומנות כהשערות.",
+   "questions": [
+    "Q54",
+    "Q57",
+    "Q52"
+   ],
+   "lang": "he",
+   "title_en": "Research update 29.12.2026: documented, family and guess",
+   "period_en": "2026",
+   "lead_en": "No breakthrough yet: no new record has closed [[P5|Allegria]]'s birthplace, [[P4|Joseph]]'s Italian service or [[P17|Bernard]], and there is no documented ten-generation chain for any line. The progress is documented candidates, nine free full death-certificate requests sent and awaiting, and narrowing of several traditions. Hypotheses are listed separately, labelled as guesses, and were not merged into the tree as facts.",
+   "paragraphs_en": [
+    "Documented: the French register of deaths (INSEE) lists Morocco-born ALEZRA deaths: Salomon (1906), Esther (1907, died Marseille 4.1.1994), Zarie (1913, died Drancy 23.12.1989), Sarah (1928) and Rebecca (1930), plus Alice ELZRA, born Morocco 29.10.1926 [S27]. Maurice HAMY was born in Egypt on 22.2.1915 and died in France in 1994, the only Egypt-born person among 371 HAMY deaths there [S28]. INSEE has no parents or spouse, and 1 January birth dates are probably year-only placeholders. The people's existence is documented; kinship to Allegria or Joseph is proven for none of them.",
+    "Documented: nine free requests for full death certificates (copie intégrale) were sent and are awaiting, with nothing paid: Esther in Marseille (request 73-29659), Salomon in Sarcelles, Sarah in Paris, Rebecca in Villeurbanne, Annette Hemy and Albert Rousso in Paris, Maurice Hamy in Férolles-Attilly, Zarie in Drancy and Alice in Quesnoy-sur-Deûle. The parents fields on the acts are the decisive test for several hypotheses below.",
+    "Documented: Fortunée Lazraa in Alexandria, wife of Ezra Setton, with children from 1918 to 1925, no parents or birthplace [S29]. In Tangier, Simon Belezra appears in a secondary source as technical director of the first tobacco factory and a 1930 Legislative Assembly member, and the Dutch National Archive index lists Benlezraa in the Assembly context [S30]. Lezra/Benlezra burials and Alliance pupils concentrate in Tangier, without first names and a generation later [S31].",
+    "Family, as told on 29.12.2026: Grandma Sharina remembers her mother Allegria saying her whole family, or part of it, perished in the earthquake in Safed or Tiberias, possibly later. The documented check: the great 1837 earthquake was about 57 years before her birth; on 11.7.1927 she was about 33 in Egypt, and a contemporary report said there were no Jewish casualties in the country [S33]; there was no lethal Safed/Tiberias earthquake in her childhood, and later lists checked (Safed 1929, Tiberias 1938) contain no Lazra. The inference, not proof: the tradition is probably compressed from an earlier generation or another event. This does not disprove a Tiberias or Safed origin.",
+    "Family: Grandma Sharina's memory is hazy, so Esther stays open in all three directions and is not closed: Joseph's sister, Ezer and Masouda's daughter, or Esther Alezra on Allegria's side. The tree has two Esthers and two Flors in two generations; cousins may have been named for aunts, in Sephardi custom, or memory raised or lowered a generation.",
+    "Hypotheses, Allegria's side (guess, not in the tree): Esther, Salomon and Zarie could be Allegria's siblings, and Sarah, Rebecca and Alice the next generation or another branch, with a chronology tension if the parents died in her childhood. Fortunée Lazraa could be a sister or relative. Simon/Simeon of Tangier could be a brother, his father Jacob could be her father, and Hanna versus Aicha Benamor could be two wives and half-siblings, a tree error, or a different Jacob [S34]. Ranked Allegria routes, all hypotheses: born Casablanca, childhood in Tiberias or Safed, orphaned and sent to Egypt; born and raised in Casablanca, parents killed in the August 1907 riots when she was about 13 [S32]; or born in Tiberias or Safed to Moroccan parents, the 1951 card recording origin or error. A Tafilalet origin, where an Elzra cluster is documented, is a further hypothesis; a link to Yaakov Elzra there is unproven. Decisive tests: parents on the Esther and Salomon acts, the Oran 1912 marriage act, Nantes 92PO/C/63 and the Tiberias 1903 nüfus.",
+    "Hypotheses, Joseph's side (guess): Maurice Hamy could be Joseph's son (Joseph was about 27 in 1915), a nephew, or unrelated; his death act will decide. Joseph could have been an Italian citizen or protégé born in Haifa, with a temporary peacetime conscription dispensation abroad or service in 1908–1910, Libya 1911–1912, the First World War, or the 1917–1918 Palestine hunters company; no service is proven. Clara and Rachel could be sisters, half-sisters, an aunt, or an error in the Livorno report, and Felix versus Yitzhak as Mordechai's father could be one man under civil and Hebrew names or a generation mix-up. Hemsi for Lola could be another family spelling or a transcription error [S25].",
+    "Hypotheses, Shapira and Rousso (guess): the Bernard who arrived on 13.1.1957 is probably Israel's father, and his arrival fits the ship Misr reaching Naples on 6.1.1957, but there is no named passenger list. Isidore probably reached Egypt from Eastern Europe between 1881 and 1894, and Sharina was probably a Sephardi or local Sarina; her maiden name was not found. Albert Rousso and Annette Hemy are probably historian Henry Rousso's parents, Martine probably his sister, and the Egypt-born Rousso cohort in France probably siblings; Henry's parents are unnamed in public sources, and the Paris acts will decide [S28].",
+    "Negatives and corrections: still no substantive archive reply, only acknowledgements and case numbers. Holon cemetery opened in 1964, not 1976. The National Library's Alexandria marriage authorizations are 1934–35 only and will not cover a marriage around 1912. There is no Felix Lazra in Egypt in 1941; that mixed Felix Hemy with Massoud/Felix of London. Eliaou Alezra's birthplace and parents are unproven. Next free targets: ANOM Oran marriages 1912, Nantes 92PO/C/63, Tiberias and Haifa nüfus, IGRA Cairo Ashkenazi report 1938, JewishGen profile check on the evening of 29.12.2026, JPress, Montefiore censuses, and immigrant lists for Bernard and Clement."
+   ],
+   "open_en": "Awaiting the nine certificates and archive replies. Until then every candidate stays out of the tree and hypotheses stay labelled as guesses."
   }
  ],
  "log": [
@@ -6428,6 +6579,94 @@ window.FAMILY = {
     "P10"
    ],
    "result": "No public mention of Clement Hemi at Ein Gev; no published archive email (only resort reservations). Ein Gev archive is catalogued at NLI with 8,704 digitized photos 1937-2007. HSJE holds no life-cycle documents and requires name+phone signature, so no email sent (owner rule: no phone)."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Deep round: Allegria / Elzra; Joseph Italy; Shapira; Gmail",
+   "query": "Allegria Elazra Lazra Alzra Tafilalet Tiberias; Joseph Hemy classe 1888 leva; Bernard Isidore Shapira Cairo; archive replies",
+   "people": ["P4", "P5"],
+   "result": "No new direct record. Allegria: Tafilalet Alzra cluster solid, Yaakov attested in parents generation, Tiberias Yosef a-Lazra c1889 wife Yafa Elhadif is not her father (parents Yaakov+Hanna), possible uncle; decisive free sources ISA Nufus Tiberias 1903 nef-361/1 and CADN 92PO/C/63. Joseph: classe 1888 born/resident abroad likely provisional peacetime dispensation (Ungaretti parallel, Alexandria 8.2.1888), WWI service unresolved, Cacciatori di Palestina 1918 hypothesis only; Ancestry lead Joseph Hemy + Allegra Lazzaro, add Lazzaro variant. Shapira: surname in 20c Cairo index, Ashkenazi community pattern, Lehmann personal material in Sephardic chief rabbinate boxes not Ashkenazi series; next IGRA 1938 Ashkenazi Cairo report. Gmail: Livorno archivist ill, NLI ref 00295095, Israel Museum forwarded, no substantive reply yet. No money spent."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "INSEE French register of deaths (acte-deces.fr family pages)",
+   "query": "ALEZRA; ELZRA; HAMY; ROUSSO; HEMY",
+   "people": [
+    "P5",
+    "P4",
+    "P11",
+    "P22"
+   ],
+   "sources": [
+    "S27",
+    "S28"
+   ],
+   "result": "Documented existence only, no parents/spouse in INSEE, no kinship proven. Morocco-born ALEZRA: Salomon 1906, Esther 1907 d Marseille 4.1.1994 acte 21/R1, Zarie 1913 d Drancy 23.12.1989 acte 585, Sarah 1928, Rebecca 1930; Alice ELZRA b Morocco 29.10.1926 d Quesnoy-sur-Deûle 5.3.2002 acte 13. Maurice HAMY b Egypt 22.2.1915 (Cairo per GénéaFrance, same INSEE file, not independent) d Férolles-Attilly 28.7.1994 acte 167, only Egypt-born among 371 HAMY deaths. Egypt-born ROUSSO: Suzanne 1913, Anna 1915, Albert 1924, Jacqueline 1927, Sabatino 1929; Annette under maiden HEMY. Jan-1 dates likely placeholders; secondary birth-city claims for Salomon/Rebecca unverified, not stated as fact."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "French mairies: free copie intégrale death-certificate requests",
+   "query": "Esther/Salomon/Sarah/Rebecca ALEZRA; Alice ELZRA; Maurice HAMY; Zarie ALEZRA; Annette HEMY; Albert ROUSSO",
+   "people": [
+    "P5",
+    "P4",
+    "P11",
+    "P22"
+   ],
+   "sources": [
+    "S27",
+    "S28"
+   ],
+   "result": "Nine free requests sent and awaiting, no fees paid, parents fields pending: Esther Marseille request 73-29659; Salomon Sarcelles email acknowledged; Sarah Paris ref D20261203345; Rebecca Villeurbanne request 8-10446; Annette HEMY and Albert ROUSSO Paris; Maurice HAMY Férolles-Attilly mairie form confirmed receipt, no reference; Zarie email to Drancy état civil awaiting acceptance; Alice email to Quesnoy-sur-Deûle awaiting reply. Candidates are not merged into the tree unless parents/ages/places confirm."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Farhi Alexandria Actes de Notoriété; Tangier (Tedano/Laredo, Dutch National Archive, Yahasra, Geneanet)",
+   "query": "Fortunée Lazraa Setton; Simon Belezra/Benlezraa Tangier; Jacob BenLezra Aicha Benamor Simeon",
+   "people": [
+    "P5"
+   ],
+   "sources": [
+    "S29",
+    "S30",
+    "S31",
+    "S34"
+   ],
+   "result": "Fortunée née Lazraa documented in Alexandria, wife of Ezra Setton, children Albert 1918 (4.3 vs 4.5 conflict), André 1920, Freddy 1923, Denise 1925; no parents/birthplace, link to Allegria guess only. Simon Belezra secondary source plus Dutch archive index Benlezraa, S. file 106 corroborate surname/Assembly link only; identity with Geneanet Simeon b1886, parents and Allegria link unproven; Hanna vs Aicha Benamor open, not merged. Yahasra aggregate: 7/8 Lezra/Benlezra burials Tangier Route de Rabat (post-1935), 21/22 AIU pupils Tangier 1934-63, no names."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Family detail from Shahar; earthquake and Casablanca 1907 checks; Esther directions",
+   "query": "Allegria family perished earthquake Safed/Tiberias; 1837; 1927 JTA; Safed 1929; Tiberias 1934/1938; Casablanca August 1907 Pisa",
+   "people": [
+    "P5",
+    "P4"
+   ],
+   "sources": [
+    "S32",
+    "S33"
+   ],
+   "result": "Family (29.12.2026): grandmother Sharina recalls Allegria said her whole family, or part, perished in the Safed or Tiberias earthquake, possibly later; her memory is hazy. Documented check: 1837 mass quake about 57 years before Allegria b~1894; 11.7.1927 she was about 33 in Egypt and JTA reported no Jewish casualties in the country; no lethal Safed/Tiberias quake in her childhood; later lists checked contain no Lazra (Safed 1929, Tiberias flood 1934 no public named list, Tiberias 1938 all 19 named, no Lazra). Inference: tradition likely compressed an earlier generation or another event; not a disproof of Tiberias/Safed origin. Casablanca Aug 1907 riots about 30 killed/250 kidnapped at her age about 13, named relief/orphan lists created (AIU MOROCCO II C 3), names unpublished; hypothesis only. Esther stays open: Joseph's sister vs Ezer+Masouda's daughter vs Allegria-side Esther Alezra; two Esthers/two Flors noted, Sephardi naming after aunts possible."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Hypotheses register (guess tier, not merged); negatives/corrections; next free targets",
+   "query": "Allegria routes; Maurice son of Joseph; Joseph Italian service; Clara/Rachel Felix/Yitzhak; Bernard Misr; Henry Rousso parents; Hemsi Lola",
+   "people": [
+    "P5",
+    "P4",
+    "P17",
+    "P11",
+    "P22",
+    "P12"
+   ],
+   "sources": [
+    "S25",
+    "S27",
+    "S28",
+    "S34"
+   ],
+   "result": "GUESS ONLY, each with its test: Alezra cohort possible Allegria siblings/relatives/next generation (chronology tension; certificate parents decide); Maurice possible son of Joseph vs nephew/unrelated (his act); Fortunée possible sister/relative (Alexandria marriage record); Simon/Simeon possible brother, Jacob possible father, Hanna/Aicha two wives or error (ANOM Oran mariages 1912); Allegria routes ranked Casablanca-born/Tiberias-Safed childhood orphan Egypt, Casablanca 1907 orphan, Tiberias/Safed-born Moroccan parents card origin/error, Tafilalet Elzra origin; Joseph Italian citizen/protected, Haifa birth, leva exemption/service windows, Cacciatori hypothesis (ASDMAE consular, Nufus); Clara/Rachel sisters/half/aunt/error, Felix/Yitzhak one man or mix-up; Bernard = Israel's father, Misr Naples 6.1.1957 timing only no passenger list, Isidore Eastern Europe 1881-94, Sharina a Sephardi/local Sarina (Lehmann, immigrant list); Albert+Annette = Henry Rousso's parents, Martine sister, Rousso cohort siblings (Paris acts); Hemsi Lola variant vs transcription error. Negatives/corrections: no substantive archive reply yet, only procedural acks/case numbers; Holon cemetery opened 1964 not 1976; NLI Alexandria marriage authorizations 1934-35 only; no Felix Lazra Egypt 1941 (Felix Hemy + London Massoud/Felix mix); Eliaou Alezra birthplace/parents unproven; Henry Rousso parents unnamed publicly. Next free: ANOM Oran 1912, Nantes 92PO/C/63 99 scans, ISA Nufus Tiberias/Haifa, IGRA Cairo 1938, JewishGen profile check evening 29.12.2026, JPress, Montefiore wildcards, immigrant lists Bernard/Clement. No money spent, no private contact details recorded."
   }
  ],
  "agent": {
