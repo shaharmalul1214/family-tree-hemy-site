@@ -6667,6 +6667,17 @@ window.FAMILY = {
     "S34"
    ],
    "result": "GUESS ONLY, each with its test: Alezra cohort possible Allegria siblings/relatives/next generation (chronology tension; certificate parents decide); Maurice possible son of Joseph vs nephew/unrelated (his act); Fortunée possible sister/relative (Alexandria marriage record); Simon/Simeon possible brother, Jacob possible father, Hanna/Aicha two wives or error (ANOM Oran mariages 1912); Allegria routes ranked Casablanca-born/Tiberias-Safed childhood orphan Egypt, Casablanca 1907 orphan, Tiberias/Safed-born Moroccan parents card origin/error, Tafilalet Elzra origin; Joseph Italian citizen/protected, Haifa birth, leva exemption/service windows, Cacciatori hypothesis (ASDMAE consular, Nufus); Clara/Rachel sisters/half/aunt/error, Felix/Yitzhak one man or mix-up; Bernard = Israel's father, Misr Naples 6.1.1957 timing only no passenger list, Isidore Eastern Europe 1881-94, Sharina a Sephardi/local Sarina (Lehmann, immigrant list); Albert+Annette = Henry Rousso's parents, Martine sister, Rousso cohort siblings (Paris acts); Hemsi Lola variant vs transcription error. Negatives/corrections: no substantive archive reply yet, only procedural acks/case numbers; Holon cemetery opened 1964 not 1976; NLI Alexandria marriage authorizations 1934-35 only; no Felix Lazra Egypt 1941 (Felix Hemy + London Massoud/Felix mix); Eliaou Alezra birthplace/parents unproven; Henry Rousso parents unnamed publicly. Next free: ANOM Oran 1912, Nantes 92PO/C/63 99 scans, ISA Nufus Tiberias/Haifa, IGRA Cairo 1938, JewishGen profile check evening 29.12.2026, JPress, Montefiore wildcards, immigrant lists Bernard/Clement. No money spent, no private contact details recorded."
+  },
+  {
+   "date": "2026-12-29",
+   "where": "Correction: Casablanca French consular registers; La Bourse égyptienne OCR; JDC Transmigrants",
+   "query": "Nantes 245EC Casablanca gaps; La Courneuve 486QO Casablanca 1889-1911; La Bourse égyptienne 19.3.1942 engagement; JDC Transmigrants Egypt",
+   "people": [
+    "P5",
+    "P4",
+    "P17"
+   ],
+   "result": "Correction/precision: Nantes Casablanca primata 245EC has gaps 1905-09 and 1911-12, BUT duplicata at La Courneuve 486QO covers Casablanca 1889-1911 (1901-1917 series), with a free online form for consular acts 1900-1925; French citizens/protected only, so absence would not refute presence in Casablanca. La Bourse égyptienne 19.3.1942 engagement OCR lead is almost certainly Henri Haïm, not Hemy — ruled out as a Hemy lead pending the page image, do not use. JDC Transmigrants Egypt section: 13 names, no Shapira/Rousso/Sarina."
   }
  ],
  "agent": {
